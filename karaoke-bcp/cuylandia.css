@@ -1,5 +1,5 @@
 /* CuyLandia skin: playback, timing and offline behavior stay in their own modules. */
-:root{--blue:#062d69;--orange:#ff5c00;--yellow:#ffc844;--cream:#fff8ef;--ink:#062d69;--red:#ff5c00;--display:"Flexo Karaoke",Flexo,Arial,sans-serif}
+:root{--blue:#062d69;--orange:#ff5300;--yellow:#ffc844;--cream:#fff8ef;--ink:#062d69;--red:#ff5c00;--display:"Flexo Karaoke",Flexo,Arial,sans-serif}
 body{font-family:var(--display);background:var(--blue);color:white}
 .app,.stage{overflow:clip;background:radial-gradient(ellipse at 15% 12%,#104480 0,transparent 55%),linear-gradient(135deg,#062d69,#052457);color:white}
 .app::before,.stage::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url("assets/brand/cuylandia/star.svg") 6% 21%/38px 38px no-repeat,url("assets/brand/cuylandia/star.svg") 92% 38%/65px 65px no-repeat,url("assets/brand/cuylandia/star.svg") 13% 87%/22px 22px no-repeat;opacity:.85}
@@ -10,7 +10,7 @@ body{font-family:var(--display);background:var(--blue);color:white}
 .cuyLogo img{position:absolute;width:210%;max-width:none;height:auto;left:-55%;top:-96%}
 .brandEyebrow{margin:14px 0 0;color:#ffc844;font-size:12px;font-weight:700;letter-spacing:.15em}
 .brandHeadline{margin:0;font-size:clamp(32px,4.2vw,68px);font-weight:800;line-height:1.05;letter-spacing:-.03em}
-.brandHeadline em{color:#ff8a43;font-style:normal}
+.brandHeadline em{color:var(--orange);font-style:normal}
 .brandDescription{margin:8px 0 0;color:#d5d2ff;font-size:16px;line-height:1.5}
 .catalog{max-width:900px;align-self:stretch;justify-content:center}
 .controller-shell .songs{margin-inline:0;padding:3px 4px 10px;gap:10px}
@@ -60,7 +60,7 @@ body{font-family:var(--display);background:var(--blue);color:white}
 .stage .top .samayLogo{margin-inline:auto}
 .stage .fullscreenControl{margin-left:0}
 .controller-shell .brandHeadline{font-size:clamp(30px,3.6vw,54px);max-width:16ch;margin-top:12px}
-.controller-shell .brandDescription{font-size:clamp(15px,1.45vw,21px);line-height:1.55;max-width:37ch;color:#ff5c00;font-weight:600}
+.controller-shell .brandDescription{font-size:clamp(15px,1.45vw,21px);line-height:1.55;max-width:37ch;color:var(--orange);font-weight:600}
 .brandDescription strong{display:block;font-weight:600;margin-top:8px;color:#ffb17e}
 @media(orientation:portrait){.controller-shell .brandHeadline{max-width:22ch}.controller-shell .brandDescription{max-width:40ch}}
 @media(min-width:700px) and (orientation:portrait){.top .samayLogo{width:134px}.controller-shell{grid-template-rows:80px auto minmax(0,1fr)}.stage{grid-template-rows:80px var(--brand-row) minmax(0,1fr) 64px}}
