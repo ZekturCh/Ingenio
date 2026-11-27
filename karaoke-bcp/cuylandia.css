@@ -34,7 +34,7 @@ body{font-family:var(--display);background:var(--blue);color:white}
 .stage .lyricContext{color:#cecbf7}.stage .lyricContext.previous{color:#9c95d6}.stage.preparing .currentBase{color:#ff934f}.stage.preparing .lyrics #next{color:#fff8ef}
 .infoCard{background:#fff8ef;color:var(--ink);border-radius:24px;border:0;box-shadow:none}.title,.infoCard .artist{font-weight:800}.state{color:#5b5580}.playBtn{background:var(--orange);border-color:#ff9655;box-shadow:none}.seek::-webkit-slider-thumb{background:#ff5c00;border-color:#fff}.seek::-moz-range-thumb{background:#ff5c00;border-color:#fff}
 .sceneFooter{display:flex;justify-content:space-around;align-items:center;color:#ff8947;font-size:28px}.sceneFooter span:nth-child(2){font-size:18px;color:#cbc6ff}
-.music-volume{background:#fcf9fff5;color:#191060;border-color:#b8b0f4}.device-dialog{background:#fff8ef;color:#191060;border-color:#bab0fa;font-family:var(--display)}.device-controls{font-family:var(--display)}
+.device-dialog{background:#fff8ef;color:#191060;border-color:#bab0fa;font-family:var(--display)}.device-controls{font-family:var(--display)}
 :focus-visible{outline-color:#ffae74}
 .single-track .search,.single-track .seeAll{display:none}
 .single-track .controller-shell .songs{overflow:visible}
@@ -54,12 +54,13 @@ body{font-family:var(--display);background:var(--blue);color:white}
 /* Client reference: large white sparkles with smaller orange diamonds, no marquee signs. */
 .app::before,.stage::before{background:url("assets/brand/cuylandia/sparkles.svg") 3% 28%/clamp(35px,6vw,90px) auto no-repeat,url("assets/brand/cuylandia/sparkles.svg") 97% 37%/clamp(30px,5vw,74px) auto no-repeat,url("assets/brand/cuylandia/star.svg") 14% 89%/20px 20px no-repeat;opacity:.95}
 .app::after,.stage::after{display:none}
-.top .samayLogo{position:relative;display:block;flex:none;width:94px;aspect-ratio:939/560;overflow:hidden}
+.samayLogo{display:block;width:94px;aspect-ratio:939/560;overflow:hidden}
+.footerSamay{position:fixed;z-index:10;left:50%;bottom:max(6px,env(safe-area-inset-bottom));transform:translateX(-50%);pointer-events:none}
 .samayLogo img{position:absolute;max-width:none;width:138.45%;left:-19.28%;top:-67.5%;height:auto}
 .stage .top .samayLogo{margin-inline:auto}
 .stage .fullscreenControl{margin-left:0}
 .controller-shell .brandHeadline{font-size:clamp(30px,3.6vw,54px);max-width:16ch;margin-top:12px}
-.controller-shell .brandDescription{font-size:clamp(15px,1.45vw,21px);line-height:1.55;max-width:37ch}
+.controller-shell .brandDescription{font-size:clamp(15px,1.45vw,21px);line-height:1.55;max-width:37ch;color:#ff5c00;font-weight:600}
 .brandDescription strong{display:block;font-weight:600;margin-top:8px;color:#ffb17e}
 @media(orientation:portrait){.controller-shell .brandHeadline{max-width:22ch}.controller-shell .brandDescription{max-width:40ch}}
 @media(min-width:700px) and (orientation:portrait){.top .samayLogo{width:134px}.controller-shell{grid-template-rows:80px auto minmax(0,1fr)}.stage{grid-template-rows:80px var(--brand-row) minmax(0,1fr) 64px}}

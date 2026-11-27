@@ -1,6 +1,6 @@
 import { SONGS, roomFromUrl, sendCommand } from "./shared.js?v=20261127-2";
 import { $, icons, loadFavorites, toggleFavorite, toggleFullscreen, normalizeSearch, escapeHtml } from "./ui.js";
-import { mountPlayer } from "./player.js?v=20261127-4";
+import { mountPlayer } from "./player.js?v=20261127-5";
 
 const room = roomFromUrl();
 document.documentElement.classList.toggle("single-track", SONGS.filter(song => song.enabled).length === 1);
@@ -20,7 +20,7 @@ async function preparePlayer() {
   preparingPlayer = true;
   try {
     // Reuse the standalone screen's markup so both playback modes stay visually identical.
-    const response = await fetch("./player.html?v=20261127-4");
+    const response = await fetch("./player.html?v=20261127-5");
     if (!response.ok) throw new Error("Player unavailable");
     const page = new DOMParser().parseFromString(await response.text(), "text/html");
     const stage = page.querySelector("#stage"), audio = page.querySelector("#audio");

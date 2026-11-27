@@ -1,11 +1,11 @@
 {
-  "version": "4bdf8a1a87537c75bb62",
-  "totalBytes": 5563404,
+  "version": "33e256095e1886556f72",
+  "totalBytes": 5565119,
   "assets": [
     {
       "url": "admin.html",
       "size": 5605,
-      "sha256": "c4cc068f53e17bb6ad618fb72aea2c6642726e3b29b738a434cadedc7ef0e4d4"
+      "sha256": "b0844f524324eace90c138610ed73e5e857feb76dabf87bd519136b2d3b3646b"
     },
     {
       "url": "assets/audio/bluetooth-calibration.wav",
@@ -175,17 +175,17 @@
     {
       "url": "controller.js",
       "size": 7412,
-      "sha256": "670af0fb887e937d54a990238c3a9b6a31c66d3f7a6cb5050d4ca428031d88a5"
+      "sha256": "f8fb039869fb03724960d1431ce095e6c11bcedf5a1159135eda435ccdc5ba5e"
     },
     {
       "url": "cuylandia.css",
-      "size": 9473,
-      "sha256": "a7e6ed9c55432b781f063dfcd9f351e381d964cae3b0f0c3c1b11d3bc6da75ef"
+      "size": 9540,
+      "sha256": "c381f6e641e169a61418ec2d53a89427561238d8592c60cfb2bdbb579628cc56"
     },
     {
       "url": "device-menu.css",
-      "size": 5193,
-      "sha256": "fed361dfe3c0ee5b235b25b84449c998ff765f58767bc77663e9d9b231d6d31e"
+      "size": 5578,
+      "sha256": "e958221cc6b20cccf234cc0a1cb42e1c530d117e805fe694c5a120007901986c"
     },
     {
       "url": "device-menu.js",
@@ -194,8 +194,8 @@
     },
     {
       "url": "index.html",
-      "size": 2881,
-      "sha256": "45ed68eb29701b5a1014946d28f95b1c0fa97344a72a53569352bd0baf8d930a"
+      "size": 2883,
+      "sha256": "54730b7e3e38f8227b77c077bfe7c7e551a66984c75b426cbc11a1503ed51b30"
     },
     {
       "url": "karaoke.css",
@@ -214,8 +214,8 @@
     },
     {
       "url": "music-volume.js",
-      "size": 3013,
-      "sha256": "66d2fe20b01ef887809e5fb3a7b0e8b37da58bec2665df570df67c1d761bfff4"
+      "size": 4266,
+      "sha256": "28529cf4e7ce0f7f66860f37f313ddefa98556c9f5101e567c0d1c0751f50429"
     },
     {
       "url": "offline.js",
@@ -225,12 +225,12 @@
     {
       "url": "player-entry.js",
       "size": 72,
-      "sha256": "d4fc0fa62e8edfc669a0a46bc0c79035a438d48e93bd080f59406dc0cef97c9f"
+      "sha256": "02654725f0f748c313282a5f9b503e816f926ae6bbc1a45ad50cfa0cb2dbbf3b"
     },
     {
       "url": "player.html",
-      "size": 4301,
-      "sha256": "35c452353bd2fc1d86de3071474641fb33b2512ff5229dc482558235d8859f1e"
+      "size": 4309,
+      "sha256": "610e0b97f2f9efe539c0ea1e1a3e1551b96d2ba3d28d1cb5c865446045c8b1c4"
     },
     {
       "url": "player.js",
@@ -270,7 +270,7 @@
     {
       "url": "timing-editor.html",
       "size": 3355,
-      "sha256": "712a6aeec44c129cf0f7b1629fb93d620ef689aac87b746de9a8ca42a002a459"
+      "sha256": "3cf8939921b308e08679a2b62127ff85a74a6560d1518ef9e55bb98f1e237fe5"
     },
     {
       "url": "timing-editor.js",

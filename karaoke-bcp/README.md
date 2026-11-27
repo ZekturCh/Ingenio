@@ -5,8 +5,9 @@ en `assets/brand/cuylandia/`. `cuylandia.css` aplica el tema al selector, la
 reproducción y los diálogos, conservando Flexo y los controles de audio existentes.
 La corrección del cliente usa azul marino, destellos blancos grandes y naranja
 pequeños (`sparkles.svg`), sin los letreros grandes de marquesina: eran referencia
-de estilo. El logo Samay aportado (`samay.png`) aparece en el encabezado de ambas
-vistas. El inicio muestra el texto aprobado «¡Tu voz es aliada de la Navidad!».
+de estilo. El logo Samay aportado (`samay.png`) aparece al pie, centrado, en ambas
+vistas. El inicio muestra «¡Tu voz es aliada de la Navidad!» y la invitación
+«Canta con nosotros este villancico» en naranja BCP.
 Los gráficos decorativos no capturan toques y se guardan con el paquete offline.
 El único tema activo es **Bells Samay**, la versión recomendada aportada (1:25),
 copiada sin recomprimir en `songs/bells-samay/audio.mp3`. La letra y sus tiempos
@@ -15,8 +16,10 @@ de Mureka. El catálogo anterior está respaldado en `songs/catalog-archive-2026
 sus archivos siguen en el repo, pero no se ofrecen ni se descargan en el paquete actual.
 Los apartados siguientes documentan importaciones y ajustes históricos.
 
-El volumen de la música se controla en vivo desde la barra inferior central,
-tanto en el selector como durante la reproducción. Incluye silenciar/restaurar,
+El volumen de la música se controla desde un botón blanco de parlante abajo a la
+derecha. Al tocarlo se despliega el panel; se cierra al tocar fuera, volver a tocar
+el botón o pulsar Escape. Funciona tanto en el selector como durante la reproducción.
+Incluye silenciar/restaurar,
 guarda el nivel en este navegador y funciona offline. Solo afecta al audio de
 la canción: no modifica el volumen de Windows, del micrófono ni de otros programas.
 
