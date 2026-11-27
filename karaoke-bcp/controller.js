@@ -81,7 +81,7 @@ function renderSongs() {
   $("#songs").innerHTML = list.length ? list.map((song) => `
     <article class="song enabled">
       <button class="songSelect" data-song="${escapeHtml(song.id)}" aria-label="${escapeHtml(song.title)}">
-        <i class="songNote" data-lucide="music-2" aria-hidden="true"></i>
+        <img class="songNote songMascot" src="assets/brand/cuylandia/cuy-navidad.webp" alt="" aria-hidden="true" width="96" height="96">
         <span class="songCopy"><b>${escapeHtml(song.title)}</b><span class="artist">${escapeHtml(song.artist)}</span></span>
       </button>
       <button class="fav ${favorites.has(song.id) ? "on" : ""}" data-fav="${escapeHtml(song.id)}" aria-label="Favorita: ${escapeHtml(song.title)}" aria-pressed="${favorites.has(song.id)}" title="Favorita"><img class="favoriteGlyph" src="assets/brand/cuylandia/star.svg" alt=""></button>

@@ -1,16 +1,21 @@
 {
-  "version": "bce6eed78366921d5cb2",
-  "totalBytes": 5565067,
+  "version": "1178f0a57a7c5de5cfd7",
+  "totalBytes": 5602433,
   "assets": [
     {
       "url": "admin.html",
       "size": 5605,
-      "sha256": "a7db1fc13953280c640c509260dc71c08afaad6ee0eae43cac583194f36a2ef8"
+      "sha256": "7ac54791c9c60621e687451533fa281fb0ce1427d13ef464b4a0385c50673a4e"
     },
     {
       "url": "assets/audio/bluetooth-calibration.wav",
       "size": 882044,
       "sha256": "1120b29ecb866a094aba43611b4f7166d46187c3bbc2ae6d76c712e574f16f06"
+    },
+    {
+      "url": "assets/brand/cuylandia/cuy-navidad.webp",
+      "size": 37174,
+      "sha256": "3dbb627506f0a7f77eb076f3c27b7a092f8d57e5ac22d78e5dba5e67260ffaa7"
     },
     {
       "url": "assets/brand/cuylandia/logo.png",
@@ -174,13 +179,13 @@
     },
     {
       "url": "controller.js",
-      "size": 7412,
-      "sha256": "f8fb039869fb03724960d1431ce095e6c11bcedf5a1159135eda435ccdc5ba5e"
+      "size": 7475,
+      "sha256": "532ec7f7d8b91a17431b9002b07dc3720bedf4f3d742508a97020bf289d857a0"
     },
     {
       "url": "cuylandia.css",
-      "size": 9552,
-      "sha256": "c15a2fbf9a6c8a798b9b08244b16d194392aadf569d05bfc6547ff3d181b95e8"
+      "size": 9681,
+      "sha256": "f19ce7831c1107bb8c1a800bba9d6a6184f15a3fe323bcd81241e1734437a9ed"
     },
     {
       "url": "device-menu.css",
@@ -195,7 +200,7 @@
     {
       "url": "index.html",
       "size": 2819,
-      "sha256": "c3beea583b5afa7724f316b75ab29221d6a94c5f8ed9f7dfce98fcd5a21b584f"
+      "sha256": "5dc12b7628d787692c5f762c7c87aaaf2a2975350ef030517987dc9a8120acca"
     },
     {
       "url": "karaoke.css",
@@ -230,7 +235,7 @@
     {
       "url": "player.html",
       "size": 4309,
-      "sha256": "4df171f27a6321c3c1e9cded5051d0173b33fe68b6f43164975b9bccd474762c"
+      "sha256": "196718a57c4a7e52f299db5c8f4cddab8011ef423265193fbb844b5c13e5efb1"
     },
     {
       "url": "player.js",
@@ -270,7 +275,7 @@
     {
       "url": "timing-editor.html",
       "size": 3355,
-      "sha256": "93388b3b27971e1fd20c3a295158b787beffe8d96f1281232cfce719d687160e"
+      "sha256": "c61d178ca1043c62dd362f3f9a2d52dd1f5dc2c9a239ada439f6bf1aa2aac98c"
     },
     {
       "url": "timing-editor.js",
