@@ -1,11 +1,11 @@
 {
-  "version": "33e256095e1886556f72",
-  "totalBytes": 5565119,
+  "version": "e28fa72eca89ebb4fbb2",
+  "totalBytes": 5565055,
   "assets": [
     {
       "url": "admin.html",
       "size": 5605,
-      "sha256": "b0844f524324eace90c138610ed73e5e857feb76dabf87bd519136b2d3b3646b"
+      "sha256": "d278103b5537e3b2072022267e88cff6d3f5ed70e70f8a152f1d455e0a1699ed"
     },
     {
       "url": "assets/audio/bluetooth-calibration.wav",
@@ -194,8 +194,8 @@
     },
     {
       "url": "index.html",
-      "size": 2883,
-      "sha256": "54730b7e3e38f8227b77c077bfe7c7e551a66984c75b426cbc11a1503ed51b30"
+      "size": 2819,
+      "sha256": "ddccf41296c6ae8738865c3b5370c6629340efc15dc342c28277c4ef03b79150"
     },
     {
       "url": "karaoke.css",
@@ -230,7 +230,7 @@
     {
       "url": "player.html",
       "size": 4309,
-      "sha256": "610e0b97f2f9efe539c0ea1e1a3e1551b96d2ba3d28d1cb5c865446045c8b1c4"
+      "sha256": "96defa6004126fbb1f226b5d7126d83fc8e15f2b739b1ba615d686cc2007a8c0"
     },
     {
       "url": "player.js",
@@ -270,7 +270,7 @@
     {
       "url": "timing-editor.html",
       "size": 3355,
-      "sha256": "3cf8939921b308e08679a2b62127ff85a74a6560d1518ef9e55bb98f1e237fe5"
+      "sha256": "7ee89e48a8fbac927f0b80e4be56392e66e26af7e940876cf06a385e442e896e"
     },
     {
       "url": "timing-editor.js",
