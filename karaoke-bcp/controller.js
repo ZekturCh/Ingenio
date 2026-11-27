@@ -1,6 +1,6 @@
 import { SONGS, roomFromUrl, sendCommand } from "./shared.js?v=20261030-4";
 import { $, icons, loadFavorites, toggleFavorite, toggleFullscreen, normalizeSearch, escapeHtml } from "./ui.js";
-import { mountPlayer } from "./player.js?v=20261030-5";
+import { mountPlayer } from "./player.js?v=20261127-1";
 
 const room = roomFromUrl();
 const categories = {
@@ -19,7 +19,7 @@ async function preparePlayer() {
   preparingPlayer = true;
   try {
     // Reuse the standalone screen's markup so both playback modes stay visually identical.
-    const response = await fetch("./player.html?v=20261030-5");
+    const response = await fetch("./player.html?v=20261127-1");
     if (!response.ok) throw new Error("Player unavailable");
     const page = new DOMParser().parseFromString(await response.text(), "text/html");
     const stage = page.querySelector("#stage"), audio = page.querySelector("#audio");
@@ -83,7 +83,7 @@ function renderSongs() {
         <i class="songNote" data-lucide="music-2" aria-hidden="true"></i>
         <span class="songCopy"><b>${escapeHtml(song.title)}</b><span class="artist">${escapeHtml(song.artist)}</span></span>
       </button>
-      <button class="fav ${favorites.has(song.id) ? "on" : ""}" data-fav="${escapeHtml(song.id)}" aria-label="Favorita: ${escapeHtml(song.title)}" aria-pressed="${favorites.has(song.id)}" title="Favorita"><img class="favoriteGlyph" src="assets/icons/icon-halloween.png" alt=""></button>
+      <button class="fav ${favorites.has(song.id) ? "on" : ""}" data-fav="${escapeHtml(song.id)}" aria-label="Favorita: ${escapeHtml(song.title)}" aria-pressed="${favorites.has(song.id)}" title="Favorita"><img class="favoriteGlyph" src="assets/brand/cuylandia/star.svg" alt=""></button>
     </article>`).join("") : '<p class="empty">No hay canciones con ese filtro.</p>';
   icons();
 }

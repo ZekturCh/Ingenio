@@ -1,0 +1,44 @@
+/* CuyLandia skin: playback, timing and offline behavior stay in their own modules. */
+:root{--blue:#1706a5;--orange:#ff5c00;--yellow:#ffc844;--cream:#fff8ef;--ink:#191060;--red:#ff5c00;--display:"Flexo Karaoke",Flexo,Arial,sans-serif}
+body{font-family:var(--display);background:var(--blue);color:white}
+.app,.stage{overflow:clip;background:radial-gradient(ellipse at 15% 12%,#3322c8 0,transparent 48%),linear-gradient(135deg,#1706a5,#10067b);color:white}
+.app::before,.stage::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url("assets/brand/cuylandia/star.svg") 6% 21%/38px 38px no-repeat,url("assets/brand/cuylandia/star.svg") 92% 38%/65px 65px no-repeat,url("assets/brand/cuylandia/star.svg") 13% 87%/22px 22px no-repeat;opacity:.85}
+.app::after,.stage::after{content:"";position:absolute;z-index:-1;width:55vw;height:55vw;right:-36vw;bottom:-32vw;border:2px solid #ff7d3455;border-radius:50%;box-shadow:0 0 0 36px #ff7d3410,0 0 0 72px #ff7d3408;pointer-events:none}
+.controller-shell{--playlist-inset:0%;padding-bottom:84px;gap:20px;grid-template-rows:52px auto minmax(0,1fr);min-height:0}
+.brandMasthead{gap:10px;text-align:center}
+.cuyLogo{display:block;position:relative;width:min(100%,520px);aspect-ratio:2.48;overflow:hidden;flex:none}
+.cuyLogo img{position:absolute;width:210%;max-width:none;height:auto;left:-55%;top:-96%}
+.brandEyebrow{margin:14px 0 0;color:#ffc844;font-size:12px;font-weight:700;letter-spacing:.15em}
+.brandHeadline{margin:0;font-size:clamp(32px,4.2vw,68px);font-weight:800;line-height:1.05;letter-spacing:-.03em}
+.brandHeadline em{color:#ff8a43;font-style:normal}
+.brandDescription{margin:8px 0 0;color:#d5d2ff;font-size:16px;line-height:1.5}
+.catalog{max-width:900px;align-self:stretch;justify-content:center}
+.controller-shell .songs{margin-inline:0;padding:3px 4px 10px;gap:10px}
+.playlistArea{min-height:0}
+.search{border:1px solid #ffffff50;background:#fff;color:var(--ink);box-shadow:none;border-radius:18px}
+.search button{font-weight:800;border:0;border-radius:14px;background:var(--orange);text-transform:none}
+.search:focus-within{outline-color:#ff9a58}
+.sectionHead{margin:20px 4px 12px}.sectionHead h1{font-size:18px;font-weight:700;text-transform:none}.seeAll{color:#ffad77;font-size:15px;font-weight:700;text-transform:none}
+.song{background:#fff8ef;color:var(--ink);border:1px solid #ffffff40;border-radius:18px;box-shadow:none;padding-right:8px;min-height:78px}
+.song:after{display:none}.songSelect{min-height:76px;padding:12px 16px}.songCopy b{font-weight:800;font-size:23px}.songCopy .artist{color:#5b5580;font-size:15px}.songNote{color:var(--orange)}
+.fav.on,.pumpkinFavorite.active{background:#ff8b3428}.favoriteGlyph{filter:grayscale(1);opacity:.5}.fav.on .favoriteGlyph,.pumpkinFavorite.active .favoriteGlyph{filter:none;opacity:1}
+.fullscreenControl,.iconBtn{background:#ffffff12;border:1px solid #ffffff45;box-shadow:none;border-radius:16px;color:#fff}
+.dialog,#modal{background:#1706a5;color:#fff;border:1px solid #8478ed;border-radius:26px;box-shadow:0 24px 80px #08032c66}
+#modal::before{background:url("assets/brand/cuylandia/star.svg") center/48px no-repeat;opacity:.5}
+.dialog h2{font-weight:800}.dialogArtist{color:#d5d2ff}.versions{margin-top:26px}.versionOption{border-radius:16px;border-color:#fff8;background:#fff8ef;color:var(--ink)}.versionOption strong{font-weight:800}.versionOption.recommended{border-color:#ff8139}.primaryButton{background:var(--orange);border-radius:16px}
+.activate .cuyLogo{margin:12px auto 24px}.activate h2{font-size:30px}
+.stage{--brand-overlap:0px;--brand-row:clamp(76px,13dvh,240px);grid-template-rows:56px var(--brand-row) minmax(0,1fr) 64px;padding-bottom:0}
+.stage .playerBrand{transform:none;justify-content:center;pointer-events:none}.stage .cuyLogo{width:clamp(190px,30vw,430px);max-height:100%}
+.stage .lyricPanel{padding-top:12px;padding-bottom:12px}.stage .currentBase{color:#fff8ef}.stage .currentFill{color:#ff934f}
+.stage .lyricWord{background:linear-gradient(to right,#ff934f var(--word-fill,0%),#fff8ef var(--word-fill,0%));background-clip:text;-webkit-background-clip:text;color:transparent}
+.stage .lyricContext{color:#cecbf7}.stage .lyricContext.previous{color:#9c95d6}.stage.preparing .currentBase{color:#ff934f}.stage.preparing .lyrics #next{color:#fff8ef}
+.infoCard{background:#fff8ef;color:var(--ink);border-radius:24px;border:0;box-shadow:none}.title,.infoCard .artist{font-weight:800}.state{color:#5b5580}.playBtn{background:var(--orange);border-color:#ff9655;box-shadow:none}.seek::-webkit-slider-thumb{background:#ff5c00;border-color:#fff}.seek::-moz-range-thumb{background:#ff5c00;border-color:#fff}
+.sceneFooter{display:flex;justify-content:space-around;align-items:center;color:#ff8947;font-size:28px}.sceneFooter span:nth-child(2){font-size:18px;color:#cbc6ff}
+.music-volume{background:#fcf9fff5;color:#191060;border-color:#b8b0f4}.device-dialog{background:#fff8ef;color:#191060;border-color:#bab0fa;font-family:var(--display)}.device-controls{font-family:var(--display)}
+:focus-visible{outline-color:#ffae74}
+@media(min-width:800px) and (orientation:landscape){.controller-shell{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-rows:52px minmax(0,1fr);gap:20px clamp(32px,6vw,100px);padding-inline:clamp(28px,5vw,100px)}.controller-shell .top{grid-column:1/-1}.controller-shell .brandMasthead{grid-column:1;grid-row:2;align-self:center}.controller-shell .catalog{grid-column:2;grid-row:2}.brandHeadline{text-align:left;align-self:stretch}.brandEyebrow,.brandDescription{align-self:flex-start}.cuyLogo{width:100%}.brandMasthead .cuyLogo{margin-bottom:20px}}
+@media(orientation:portrait){.controller-shell .brandMasthead .cuyLogo{width:min(78%,560px)}.brandHeadline br{display:none}.brandHeadline{font-size:clamp(28px,5vw,50px)}.brandEyebrow{margin-top:6px}.brandDescription{font-size:14px}.stage .cuyLogo{width:min(66vw,560px)}}
+@media(max-height:750px){.brandEyebrow{margin-top:4px}.brandHeadline{font-size:36px}.brandDescription{margin-top:4px}.stage{--brand-row:84px}.stage .cuyLogo{width:205px}.sectionHead{margin-top:12px}}
+@media(max-width:639px){.controller-shell{gap:12px;padding-inline:18px}.brandHeadline{font-size:28px}.brandEyebrow{font-size:10px}.songCopy b{font-size:20px}.stage{grid-template-rows:48px var(--brand-row) minmax(0,1fr) 64px}.stage .infoCard{border-radius:18px}.sectionHead h1{font-size:16px}.search button{font-size:16px;padding-inline:15px}.song{grid-template-columns:minmax(0,1fr) 44px}}
+@media(max-height:540px){.controller-shell .brandDescription{display:none}.controller-shell .brandHeadline{font-size:27px}.controller-shell .cuyLogo{max-width:240px;margin-bottom:0}.stage{--brand-row:48px;grid-template-rows:48px var(--brand-row) minmax(0,1fr);padding-bottom:66px}.stage .cuyLogo{width:120px}.stage .sceneFooter{display:none}}
+@media(min-width:700px) and (orientation:portrait){.controller-shell .song{min-height:112px}.controller-shell .songSelect{min-height:110px;padding:16px 22px}.controller-shell .songCopy b{font-size:30px}.controller-shell .songCopy .artist{font-size:21px}.sectionHead h1{font-size:25px}.seeAll{font-size:21px}.brandDescription{font-size:20px}}

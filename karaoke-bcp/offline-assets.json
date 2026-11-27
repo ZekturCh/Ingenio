@@ -1,16 +1,11 @@
 {
-  "version": "ca877c95f6cf047c8dc9",
-  "totalBytes": 122069372,
+  "version": "fbe53ec87920f4459735",
+  "totalBytes": 121534636,
   "assets": [
-    {
-      "url": "../Logo%20Samay.png",
-      "size": 61168,
-      "sha256": "245304a8d1abee025b98d3ca1455f61cdb41c043f405c23ce15c2c932e58200b"
-    },
     {
       "url": "admin.html",
       "size": 5605,
-      "sha256": "bd35e60fe0522c02df17bb8e857dd29cff7812d3a244a69b2f5f6fca7c609a3e"
+      "sha256": "f6b9c6d3be978a9a8b10840be0bb8b67d4a61d6f2fb05bbeeef7f3cd15e679c3"
     },
     {
       "url": "assets/audio/bluetooth-calibration.wav",
@@ -18,24 +13,19 @@
       "sha256": "1120b29ecb866a094aba43611b4f7166d46187c3bbc2ae6d76c712e574f16f06"
     },
     {
+      "url": "assets/brand/cuylandia/logo.png",
+      "size": 27900,
+      "sha256": "aaf81d6015c243d29fab2b561208e922459595af52f06b5ea9d311778cab14c5"
+    },
+    {
+      "url": "assets/brand/cuylandia/star.svg",
+      "size": 166,
+      "sha256": "cac4108d747f63eb6b39a372320c44278e1582c3858766964011434bc7a465dd"
+    },
+    {
       "url": "assets/decor/cinta-curva.webp",
       "size": 28380,
       "sha256": "f2e19ffd03101a8577b235ae1f2d74a60ffd356021e0573cbfef48b1bf7b493a"
-    },
-    {
-      "url": "assets/decor/criollo-guitar.webp",
-      "size": 155502,
-      "sha256": "9cf17adabb997189020d2a37d4b9a771f833165debee251883968e528e162731"
-    },
-    {
-      "url": "assets/decor/hallowow-wordmark.webp",
-      "size": 213288,
-      "sha256": "12a17beb6746dbff43e8935caab5f312efe7892d1f84e49e9bebabb80280b401"
-    },
-    {
-      "url": "assets/decor/pumpkin-hat.webp",
-      "size": 137378,
-      "sha256": "ae571076d3f875444bd2384f3c2b83c71dcfab74b0d40710c1454b068ff519cf"
     },
     {
       "url": "assets/decor/telarana-esquina.png",
@@ -148,11 +138,6 @@
       "sha256": "3baab21b2002123698e5573b3164dd142d7ebea77770b5741982fc0d3e40818c"
     },
     {
-      "url": "assets/icons/icon-halloween.png",
-      "size": 1866,
-      "sha256": "f547fe779f8ec0fb0cd90573885d05eb4be469df4de21a3e1b904d9190bc0c46"
-    },
-    {
       "url": "assets/logo-hallowow.webp",
       "size": 16498,
       "sha256": "8e10c53001d9dfc4426588d15d084bbcbbf47ab4789ac58437b959ba82e53fa6"
@@ -180,7 +165,12 @@
     {
       "url": "controller.js",
       "size": 7103,
-      "sha256": "25b76a1adf995d25cd56e51a525050f8c1f411d31f1fe8e0941d4f7c69c9fce3"
+      "sha256": "0e2ce95710812e8901be4ef756744662d33d5d17c7e8ac21d4089c1da14ae612"
+    },
+    {
+      "url": "cuylandia.css",
+      "size": 7185,
+      "sha256": "9418db0bec03a826787557f979bc4778498a71fae2209c747cfc36d843eee909"
     },
     {
       "url": "device-menu.css",
@@ -194,8 +184,8 @@
     },
     {
       "url": "index.html",
-      "size": 3099,
-      "sha256": "5d6edfe2fda4184129459890dda360bd2126966781518452b93714eb7905516f"
+      "size": 2772,
+      "sha256": "d7747085f90d7ba0873b6a117aa20f075782157af3a36c11a285f84c34456f66"
     },
     {
       "url": "karaoke.css",
@@ -225,12 +215,12 @@
     {
       "url": "player-entry.js",
       "size": 72,
-      "sha256": "eaaf132fe96b5fc86e582e6dfd9cb7b21aed1ce3f12bdf1486f30905585af90c"
+      "sha256": "dc58f8c4ac7960e48b32665830cece54d18b0393f5b0f347539bbb0135dd96a4"
     },
     {
       "url": "player.html",
-      "size": 4765,
-      "sha256": "83b29e5660dd80978a09b46c9dbb8dea1a6539557a9bf98f66f8fe621e96763d"
+      "size": 4307,
+      "sha256": "50c47191746638d83415acdf3bab884a68827aa160118d8eddd80e44a7cbaae0"
     },
     {
       "url": "player.js",
@@ -675,7 +665,7 @@
     {
       "url": "timing-editor.html",
       "size": 3355,
-      "sha256": "a35dbdcdfdcffbb6d5f9b4f03f267bfe7981eb325bd3c0eb34935537ed04e8b7"
+      "sha256": "c093f763469443f82cb7c10211ee9d09a2bf3046c3d03986421b5dce74108bae"
     },
     {
       "url": "timing-editor.js",

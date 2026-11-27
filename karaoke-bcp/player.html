@@ -3,28 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#ff6b19">
-  <title>Hallowow Criollazo | Karaoke</title>
+  <meta name="theme-color" content="#1706a5">
+  <title>CuyLandia BCP | Karaoke</title>
   <link rel="stylesheet" href="./assets/fonts/flexo/flexo.css?v=20261023-1">
   <link rel="stylesheet" href="./karaoke.css?v=20261030-1">
   <script src="./assets/vendor/lucide.min.js" defer></script>
-  <script type="module" src="./player-entry.js?v=20261030-5"></script>
-  <link rel="stylesheet" href="./device-menu.css?v=20261030-5">
-  <script type="module" src="./device-menu.js?v=20261030-5"></script>
-  <meta name="karaoke-build" content="ca877c95f6cf047c8dc9">
+  <script type="module" src="./player-entry.js?v=20261127-1"></script>
+  <link rel="stylesheet" href="./device-menu.css?v=20261127-1">
+  <script type="module" src="./device-menu.js?v=20261127-1"></script>
+  <link rel="stylesheet" href="./cuylandia.css?v=20261127-1">
+  <meta name="karaoke-build" content="fbe53ec87920f4459735">
 </head>
 <body class="player-page">
   <div class="stage idle paused" id="stage">
-    <img class="cornerWeb webLeft" src="assets/decor/telarana-esquina.png" alt="">
-    <img class="cornerWeb webRight" src="assets/decor/telarana-esquina.png" alt="">
     <header class="top">
       <a class="iconBtn" id="backBtn" aria-label="Volver al selector de canciones" title="Volver al inicio"><i data-lucide="menu"></i></a>
       <button class="fullscreenControl" id="playerFullscreenBtn" title="Pantalla completa" aria-label="Pantalla completa" aria-pressed="false"><i data-lucide="maximize"></i></button>
       <span class="sr" id="syncState" role="status">Conectando</span>
     </header>
-    <section class="brandMasthead playerBrand" aria-label="Hallowow Criollazo, Samay BCP">
-      <img class="brandWordmark" src="assets/decor/hallowow-wordmark.webp" alt="Hallowow Criollazo" fetchpriority="high">
-      <span class="brandSamay"><img src="../Logo%20Samay.png" alt="Samay BCP"></span>
+    <section class="brandMasthead playerBrand" aria-label="CuyLandia BCP">
+      <span class="cuyLogo"><img src="assets/brand/cuylandia/logo.png" alt="CuyLandia BCP" fetchpriority="high"></span>
     </section>
     <main class="playerWrap">
       <section class="lyricPanel" aria-label="Letra de la canción">
@@ -36,7 +34,7 @@
         </div>
       </section>
       <section class="infoCard" aria-label="Reproducción">
-        <div class="meta"><h1 class="title" id="title">Esperando canción</h1><p class="artist" id="artist">Samay BCP</p><span class="version sr" id="version">Sala lista</span></div>
+        <div class="meta"><h1 class="title" id="title">Esperando canción</h1><p class="artist" id="artist">CuyLandia BCP</p><span class="version sr" id="version">Sala lista</span></div>
         <div class="playback">
           <label class="sr" for="seek">Posición de la canción</label><input class="seek" id="seek" type="range" min="0" max="100" value="0" step="0.1" disabled>
           <div class="times"><span id="elapsed">00:00</span><span id="remaining">00:00</span></div>
@@ -45,22 +43,17 @@
             <button class="controlBtn" id="previousBtn" aria-label="Canción anterior" title="Anterior"><i data-lucide="skip-back"></i></button>
             <button class="playBtn" id="playBtn" aria-label="Reproducir" title="Reproducir"><i class="i-pause" data-lucide="pause"></i><i class="i-play" data-lucide="play"></i></button>
             <button class="controlBtn" id="nextBtn" aria-label="Siguiente canción" title="Siguiente"><i data-lucide="skip-forward"></i></button>
-            <button class="controlBtn pumpkinFavorite" id="favoriteBtn" aria-label="Marcar favorita" aria-pressed="false" title="Favorita"><img class="favoriteGlyph" src="assets/icons/icon-halloween.png" alt=""></button>
+            <button class="controlBtn pumpkinFavorite" id="favoriteBtn" aria-label="Marcar favorita" aria-pressed="false" title="Favorita"><img class="favoriteGlyph" src="assets/brand/cuylandia/star.svg" alt=""></button>
           </div>
           <p class="state" id="playerState" role="status">Selecciona una canción</p>
         </div>
       </section>
     </main>
-    <div class="sceneFooter" aria-hidden="true">
-      <img class="footerRibbon" src="assets/decor/cinta-curva.webp" alt="">
-      <img class="scenePumpkin" src="assets/decor/pumpkin-hat.webp" alt="">
-      <img class="sceneGuitar" src="assets/decor/criollo-guitar.webp" alt="">
-    </div>
+    <div class="sceneFooter" aria-hidden="true"><span>✦</span><span>✧</span><span>✦</span></div>
   </div>
   <dialog class="dialog activate" id="activate" aria-labelledby="activateTitle">
-    <img src="assets/decor/hallowow-wordmark.webp" alt="Hallowow Criollazo">
-    <img class="activationRibbon" src="assets/decor/cinta-curva.webp" alt="">
-    <h2 id="activateTitle">Que empiece el criollazo</h2>
+    <span class="cuyLogo"><img src="assets/brand/cuylandia/logo.png" alt="CuyLandia BCP"></span>
+    <h2 id="activateTitle">Tu momento de brillar</h2>
     <button class="primaryButton" id="activateBtn"><i data-lucide="volume-2"></i>Activar audio</button><p id="activationState" role="status"></p>
   </dialog>
   <audio id="audio" preload="metadata" src="songs/carinito/audio.mp3"></audio>

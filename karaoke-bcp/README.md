@@ -1,4 +1,11 @@
-# Hallowow Criollazo
+# CuyLandia BCP · Karaoke
+
+La identidad pública usa azul, naranja, estrellas y el logo transparente aportado
+en `assets/brand/cuylandia/`. `cuylandia.css` aplica el tema al selector, la
+reproducción y los diálogos, conservando Flexo y los controles de audio existentes.
+El repertorio actual se mantiene operativo hasta recibir la nueva canción de Mureka
+con su letra para integrarla y sincronizarla. Los apartados siguientes documentan
+las importaciones y ajustes anteriores del repertorio.
 
 El volumen de la música se controla en vivo desde la barra inferior central,
 tanto en el selector como durante la reproducción. Incluye silenciar/restaurar,
