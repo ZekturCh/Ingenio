@@ -3,6 +3,10 @@
 La identidad pública usa azul, naranja, estrellas y el logo transparente aportado
 en `assets/brand/cuylandia/`. `cuylandia.css` aplica el tema al selector, la
 reproducción y los diálogos, conservando Flexo y los controles de audio existentes.
+Los destellos (`sparkles.svg`) y la estrella de marquesina (`marquee-star.svg`)
+son trazados vectoriales escalables. Los letreros decorativos reutilizan el logo
+original y texto Flexo sobre esas estrellas. Tienen márgenes propios, no capturan
+toques y se reducen o se ocultan en pantallas muy bajas para conservar la lectura.
 El único tema activo es **Bells Samay**, la versión recomendada aportada (1:25),
 copiada sin recomprimir en `songs/bells-samay/audio.mp3`. La letra y sus tiempos
 son una transcripción local provisional, pendiente de cotejar con la letra final

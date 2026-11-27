@@ -49,3 +49,23 @@ body{font-family:var(--display);background:var(--blue);color:white}
 @media(max-width:639px){.controller-shell{gap:12px;padding-inline:18px}.brandHeadline{font-size:28px}.brandEyebrow{font-size:10px}.songCopy b{font-size:20px}.stage{grid-template-rows:48px var(--brand-row) minmax(0,1fr) 64px}.stage .infoCard{border-radius:18px}.sectionHead h1{font-size:16px}.search button{font-size:16px;padding-inline:15px}.song{grid-template-columns:minmax(0,1fr) 44px}}
 @media(max-height:540px){.controller-shell .brandDescription{display:none}.controller-shell .brandHeadline{font-size:27px}.controller-shell .cuyLogo{max-width:240px;margin-bottom:0}.stage{--brand-row:48px;grid-template-rows:48px var(--brand-row) minmax(0,1fr);padding-bottom:66px}.stage .cuyLogo{width:120px}.stage .sceneFooter{display:none}}
 @media(min-width:700px) and (orientation:portrait){.controller-shell .song{min-height:112px}.controller-shell .songSelect{min-height:110px;padding:16px 22px}.controller-shell .songCopy b{font-size:30px}.controller-shell .songCopy .artist{font-size:21px}.sectionHead h1{font-size:25px}.seeAll{font-size:21px}.brandDescription{font-size:20px}}
+
+/* Decorative cutouts occupy a reserved bottom strip, clear of touch targets. */
+.app,.stage{--decor-size:clamp(120px,22dvh,300px)}
+.app::before,.stage::before{background:url("assets/brand/cuylandia/sparkles.svg") 4% 26%/clamp(35px,6vw,90px) auto no-repeat,url("assets/brand/cuylandia/sparkles.svg") 96% 32%/clamp(30px,5vw,74px) auto no-repeat;opacity:.95}
+.controller-shell{padding-bottom:calc(var(--decor-size) + 82px)}
+.brandDecor{position:absolute;z-index:5;inset:0;pointer-events:none;user-select:none}
+.marqueeSign{position:absolute;bottom:64px;width:var(--decor-size);aspect-ratio:1;container-type:inline-size}
+.signCuy{left:clamp(12px,3vw,60px);transform:rotate(-11deg)}
+.signMode{right:clamp(12px,3vw,60px);transform:rotate(10deg)}
+.signShape{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.signFace{position:absolute;top:36%;left:19%;width:62%;height:36%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
+.signFace .cuyLogo{width:100%;margin:0;max-height:none}
+.signCuy .signFace{left:25%;width:50%}
+.modeLabel{font-family:"Flexo Karaoke",Flexo,Arial,sans-serif;font-weight:700;font-size:13cqw;line-height:1;color:white;white-space:nowrap}
+.bcpMark{position:relative;display:block;overflow:hidden;flex:none;width:67%;aspect-ratio:2.5}
+.bcpMark img{position:absolute;max-width:none;width:738.5%;height:auto;left:-319.2%;top:-596.2%}
+.stage{grid-template-rows:56px var(--brand-row) minmax(0,1fr) calc(var(--decor-size) + 70px)}
+@media(max-width:639px){.app,.stage{--decor-size:clamp(100px,14dvh,140px)}.stage{grid-template-rows:48px var(--brand-row) minmax(0,1fr) calc(var(--decor-size) + 70px)}}
+@media(max-height:600px){.app,.stage{--decor-size:76px}.controller-shell{padding-bottom:144px}.stage{grid-template-rows:48px var(--brand-row) minmax(0,1fr) 118px;padding-bottom:0}.marqueeSign{bottom:54px}.brandHeadline{font-size:28px}.controller-shell .cuyLogo{max-width:300px}}
+@media(max-width:639px) and (max-height:600px){.stage{grid-template-rows:48px 44px minmax(0,1fr);padding-bottom:66px}.stage .brandDecor{display:none}}

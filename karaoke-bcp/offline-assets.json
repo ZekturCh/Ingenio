@@ -1,11 +1,11 @@
 {
-  "version": "4c97a4922e266a7cdc82",
-  "totalBytes": 5500018,
+  "version": "222b6a2137835c9347df",
+  "totalBytes": 5506384,
   "assets": [
     {
       "url": "admin.html",
       "size": 5605,
-      "sha256": "4c11cf5712a32880864cce29e1ae386dbda5c8a9c916df5b957a7fba66c040e3"
+      "sha256": "c35082051cf05b69f5cad2691c4b7f5b46492c32f358fc5c720bb48adc9e5e10"
     },
     {
       "url": "assets/audio/bluetooth-calibration.wav",
@@ -16,6 +16,16 @@
       "url": "assets/brand/cuylandia/logo.png",
       "size": 27900,
       "sha256": "aaf81d6015c243d29fab2b561208e922459595af52f06b5ea9d311778cab14c5"
+    },
+    {
+      "url": "assets/brand/cuylandia/marquee-star.svg",
+      "size": 2985,
+      "sha256": "824299c56bb602e1f03ade532f969edd960503983b6b9c2b868d367a18e9a9aa"
+    },
+    {
+      "url": "assets/brand/cuylandia/sparkles.svg",
+      "size": 274,
+      "sha256": "9e6c97ca953916867ef09c3af770eff49557ca53bd023137112c73df7246b427"
     },
     {
       "url": "assets/brand/cuylandia/star.svg",
@@ -165,12 +175,12 @@
     {
       "url": "controller.js",
       "size": 7412,
-      "sha256": "34829bccce7837d8b423ff4234879a617b3a95bbeffe7dcad608b5afcefe2ebf"
+      "sha256": "4d5c90742cd9c4afb5d36e01ba5fda2e7e2f0cad1d5bc95cecccb1f28939d79c"
     },
     {
       "url": "cuylandia.css",
-      "size": 7629,
-      "sha256": "4bee7777cbff8090714a92a56647470dda0f05adc2427e0e91fb5a762515edd9"
+      "size": 9723,
+      "sha256": "be7215c1551f2582a8988a572c97b0350eac5418fdd33ddf12b0b3d389e44163"
     },
     {
       "url": "device-menu.css",
@@ -184,8 +194,8 @@
     },
     {
       "url": "index.html",
-      "size": 2772,
-      "sha256": "662578bcc602a582cfecf72ba15b502bcee90acc49b3496b2a025ff027283bab"
+      "size": 3330,
+      "sha256": "244bff30e6aa5c8d38de551cf0747bac21eeecc38225e2232314748f79939344"
     },
     {
       "url": "karaoke.css",
@@ -215,12 +225,12 @@
     {
       "url": "player-entry.js",
       "size": 72,
-      "sha256": "de7ab39672ca7bcd84d3cffcd20c60129ed6f1dc9eb13d034b9d99a95f92b609"
+      "sha256": "c42b80ddfa23ecde1413876ea08fdc64d3e960015c55038dd31da69e9903fcdb"
     },
     {
       "url": "player.html",
-      "size": 4310,
-      "sha256": "532dd1666c85cf5ea0ebb1fd3c7d3e604c9efd8e9f770009bdc74ab3862274c7"
+      "size": 4765,
+      "sha256": "2c75c55ce4c47bc15f4c652958fede83c0376ed454caef5a6cbd576dced1b04e"
     },
     {
       "url": "player.js",
@@ -260,7 +270,7 @@
     {
       "url": "timing-editor.html",
       "size": 3355,
-      "sha256": "a9b41cce04b7e40f12e29a7b2c89e2491b803fc0fadfa2111d2564422f36c0e4"
+      "sha256": "a1b35399d6114a33cd132c3a96387524c68880c2b06cc03f5f30f5c344c57d6e"
     },
     {
       "url": "timing-editor.js",
