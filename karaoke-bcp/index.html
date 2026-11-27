@@ -3,27 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#1706a5">
+  <meta name="theme-color" content="#062d69">
   <title>CuyLandia BCP | Karaoke</title>
   <link rel="stylesheet" href="./assets/fonts/flexo/flexo.css?v=20261023-1">
   <link rel="stylesheet" href="./karaoke.css?v=20261030-1">
   <script src="./assets/vendor/lucide.min.js" defer></script>
-  <script type="module" src="./controller.js?v=20261127-3"></script>
-  <link rel="stylesheet" href="./device-menu.css?v=20261127-3">
-  <script type="module" src="./device-menu.js?v=20261127-3"></script>
-  <link rel="stylesheet" href="./cuylandia.css?v=20261127-3">
-  <meta name="karaoke-build" content="222b6a2137835c9347df">
+  <script type="module" src="./controller.js?v=20261127-4"></script>
+  <link rel="stylesheet" href="./device-menu.css?v=20261127-4">
+  <script type="module" src="./device-menu.js?v=20261127-4"></script>
+  <link rel="stylesheet" href="./cuylandia.css?v=20261127-4">
+  <meta name="karaoke-build" content="4bdf8a1a87537c75bb62">
 </head>
 <body class="controller-page">
   <main class="app controller-shell" id="selectorView">
     <header class="top">
+      <span class="samayLogo"><img src="assets/brand/cuylandia/samay.png" alt="Samay"></span>
       <button class="fullscreenControl" id="fullscreenBtn" aria-label="Pantalla completa" aria-pressed="false" title="Pantalla completa"><i data-lucide="maximize"></i></button>
     </header>
     <section class="brandMasthead" aria-label="CuyLandia BCP">
       <span class="cuyLogo"><img src="assets/brand/cuylandia/logo.png" alt="CuyLandia BCP" fetchpriority="high"></span>
-      <p class="brandEyebrow">EL ESCENARIO ES TUYO</p>
-      <h2 class="brandHeadline">Tu voz.<br> Tu momento <em>estrella.</em></h2>
-      <p class="brandDescription">Elige tu canción y brilla cantando.</p>
+      <h2 class="brandHeadline">¡Tu voz es aliada de la <em>Navidad!</em></h2>
+      <p class="brandDescription">Elige tu villancico y canta con nosotros.<br><strong>¡Tu talento hace más grande esta misión!</strong></p>
     </section>
     <section class="catalog" aria-label="Seleccionar canción">
       <form class="search" id="searchForm" role="search">
@@ -36,10 +36,6 @@
         <section class="songs" id="songs" aria-label="Canciones" tabindex="0"></section>
       </div>
     </section>
-    <div class="brandDecor" aria-hidden="true">
-      <div class="marqueeSign signCuy"><img class="signShape" src="assets/brand/cuylandia/marquee-star.svg" alt=""><span class="signFace"><span class="cuyLogo"><img src="assets/brand/cuylandia/logo.png" alt=""></span></span></div>
-      <div class="marqueeSign signMode"><img class="signShape" src="assets/brand/cuylandia/marquee-star.svg" alt=""><span class="signFace"><span class="modeLabel">#MODO</span><span class="bcpMark"><img src="assets/brand/cuylandia/logo.png" alt=""></span></span></div>
-    </div>
   </main>
   <div id="playbackView" hidden></div>
   <dialog class="dialog" id="modal" aria-labelledby="dlgTitle">

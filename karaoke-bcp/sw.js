@@ -1,4 +1,4 @@
-const VERSION = "222b6a2137835c9347df";
+const VERSION = "4bdf8a1a87537c75bb62";
 const PREFIX = `samay-karaoke-${self.registration.scope}-`;
 const CACHE = PREFIX + VERSION;
 const manifestURL = new URL("offline-assets.json", self.registration.scope).href;
