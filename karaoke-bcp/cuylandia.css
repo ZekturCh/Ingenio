@@ -36,6 +36,13 @@ body{font-family:var(--display);background:var(--blue);color:white}
 .sceneFooter{display:flex;justify-content:space-around;align-items:center;color:#ff8947;font-size:28px}.sceneFooter span:nth-child(2){font-size:18px;color:#cbc6ff}
 .music-volume{background:#fcf9fff5;color:#191060;border-color:#b8b0f4}.device-dialog{background:#fff8ef;color:#191060;border-color:#bab0fa;font-family:var(--display)}.device-controls{font-family:var(--display)}
 :focus-visible{outline-color:#ffae74}
+.single-track .search,.single-track .seeAll{display:none}
+.single-track .controller-shell .songs{overflow:visible}
+.single-track .controller-shell .song{border:2px solid #ff985c;min-height:130px}
+.single-track .controller-shell .songSelect{min-height:128px}
+.single-track .controller-shell .songCopy b{font-size:clamp(26px,3vw,40px)}
+.single-track .controller-shell .songNote{width:52px;height:52px}
+.versionOption:only-child{grid-column:1/-1}
 @media(min-width:800px) and (orientation:landscape){.controller-shell{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-rows:52px minmax(0,1fr);gap:20px clamp(32px,6vw,100px);padding-inline:clamp(28px,5vw,100px)}.controller-shell .top{grid-column:1/-1}.controller-shell .brandMasthead{grid-column:1;grid-row:2;align-self:center}.controller-shell .catalog{grid-column:2;grid-row:2}.brandHeadline{text-align:left;align-self:stretch}.brandEyebrow,.brandDescription{align-self:flex-start}.cuyLogo{width:100%}.brandMasthead .cuyLogo{margin-bottom:20px}}
 @media(orientation:portrait){.controller-shell .brandMasthead .cuyLogo{width:min(78%,560px)}.brandHeadline br{display:none}.brandHeadline{font-size:clamp(28px,5vw,50px)}.brandEyebrow{margin-top:6px}.brandDescription{font-size:14px}.stage .cuyLogo{width:min(66vw,560px)}}
 @media(max-height:750px){.brandEyebrow{margin-top:4px}.brandHeadline{font-size:36px}.brandDescription{margin-top:4px}.stage{--brand-row:84px}.stage .cuyLogo{width:205px}.sectionHead{margin-top:12px}}

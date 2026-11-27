@@ -1,4 +1,4 @@
-import { SONGS } from "./songs/catalog.js?v=20261030-4";
+import { SONGS } from "./songs/catalog.js?v=20261127-2";
 export { SONGS };
 
 const firebaseConfig = {
@@ -25,7 +25,7 @@ async function getCloud() {
 }
 
 export const DEFAULT_ROOM = "HALLOWOW";
-export const AUDIO_URL = "songs/carinito/audio.mp3";
+export const AUDIO_URL = SONGS[0].audio;
 
 export function getSong(songId) {
   return SONGS.find((song) => song.id === songId) || null;
@@ -52,12 +52,12 @@ const localKey = (room) => `samay-karaoke-room-${normalizeRoom(room)}`;
 export async function sendCommand(room, patch) {
   const roomId = normalizeRoom(room);
   const payload = {
-    songId: patch.songId || "carinito",
-    versionId: patch.versionId || "chorus",
+    songId: patch.songId || SONGS[0].id,
+    versionId: patch.versionId || SONGS[0].versions[0].id,
     command: patch.command || "load",
     nonce: Date.now(),
-    startAt: Number(patch.startAt ?? 55),
-    endAt: Number(patch.endAt ?? 115),
+    startAt: Number(patch.startAt ?? SONGS[0].versions[0].startAt),
+    endAt: Number(patch.endAt ?? SONGS[0].versions[0].endAt),
   };
 
   try { localStorage.setItem(localKey(roomId), JSON.stringify({ ...payload, updatedAtLocal: Date.now() })); } catch {}

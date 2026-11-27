@@ -1,8 +1,9 @@
-import { SONGS, roomFromUrl, sendCommand } from "./shared.js?v=20261030-4";
+import { SONGS, roomFromUrl, sendCommand } from "./shared.js?v=20261127-2";
 import { $, icons, loadFavorites, toggleFavorite, toggleFullscreen, normalizeSearch, escapeHtml } from "./ui.js";
-import { mountPlayer } from "./player.js?v=20261127-1";
+import { mountPlayer } from "./player.js?v=20261127-2";
 
 const room = roomFromUrl();
+document.documentElement.classList.toggle("single-track", SONGS.filter(song => song.enabled).length === 1);
 const categories = {
   carinito: ["fiesta", "peru"], odiame: ["criollo", "peru", "clasicos"],
   "himno-peru": ["peru", "clasicos"], "cuando-pienses": ["peru", "fiesta"],
@@ -19,7 +20,7 @@ async function preparePlayer() {
   preparingPlayer = true;
   try {
     // Reuse the standalone screen's markup so both playback modes stay visually identical.
-    const response = await fetch("./player.html?v=20261127-1");
+    const response = await fetch("./player.html?v=20261127-2");
     if (!response.ok) throw new Error("Player unavailable");
     const page = new DOMParser().parseFromString(await response.text(), "text/html");
     const stage = page.querySelector("#stage"), audio = page.querySelector("#audio");
@@ -76,7 +77,7 @@ function renderSongs() {
     const text = normalizeSearch(`${song.title} ${song.artist} ${tags.join(" ")}`);
     return text.includes(normalizeSearch(query)) && (!onlyFavorites || favorites.has(song.id));
   });
-  $("#listTitle").textContent = onlyFavorites ? "Mis favoritas" : query ? "Canciones" : "Canciones destacadas";
+  $("#listTitle").textContent = onlyFavorites ? "Mis favoritas" : query ? "Canciones" : SONGS.length === 1 ? "Tu canción" : "Canciones destacadas";
   $("#songs").innerHTML = list.length ? list.map((song) => `
     <article class="song enabled">
       <button class="songSelect" data-song="${escapeHtml(song.id)}" aria-label="${escapeHtml(song.title)}">
@@ -88,7 +89,20 @@ function renderSongs() {
   icons();
 }
 
+function startVersion(song, version) {
+  $("#modal").close();
+  selectedSongId = song.id;
+  selectedState = { songId: song.id, versionId: version.id, command: "restart", startAt: version.startAt, endAt: version.endAt };
+  history.pushState({ karaokeView: "player" }, "", "#reproduccion");
+  showPlayback();
+  player.start(selectedState);
+  sendCommand(room, selectedState).catch(() => toast("El audio es local; no se pudo sincronizar la sala."));
+}
 function openVersions(song) {
+  if (player && song.versions.length === 1) {
+    startVersion(song, song.versions[0]);
+    return;
+  }
   $("#dlgTitle").textContent = song.title;
   $("#dlgArtist").textContent = song.artist;
   $("#modalNote").textContent = player ? (song.lyricsStatus === "pending" ? "Letra pendiente de sincronizar" : song.lyricsStatus === "estimated" ? "Letra con tiempos aproximados; pendiente de revisión" : "") : "Preparando karaoke…";
@@ -100,13 +114,7 @@ function openVersions(song) {
     const button = event.target.closest("[data-version]");
     if (!button || !player || button.disabled) return;
     const version = song.versions.find((entry) => entry.id === button.dataset.version);
-    $("#modal").close();
-    selectedSongId = song.id;
-    selectedState = { songId: song.id, versionId: version.id, command: "restart", startAt: version.startAt, endAt: version.endAt };
-    history.pushState({ karaokeView: "player" }, "", "#reproduccion");
-    showPlayback();
-    player.start(selectedState);
-    sendCommand(room, selectedState).catch(() => toast("El audio es local; no se pudo sincronizar la sala."));
+    startVersion(song, version);
   };
   $("#modal").showModal();
   if (!player) preparePlayer();

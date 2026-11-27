@@ -1,4 +1,4 @@
-import { SONGS } from "./songs/catalog.js?v=20261030-4";
+import { SONGS } from "./songs/catalog.js?v=20261127-2";
 import { parseText, timedLyrics } from "./lyrics.js";
 
 const $ = selector => document.querySelector(selector);
