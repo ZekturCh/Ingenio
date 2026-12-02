@@ -1,0 +1,994 @@
+{
+  "songId": "aplaudir-infantil",
+  "status": "estimated",
+  "reviewRequired": true,
+  "method": "local-asr-transcription",
+  "alignmentModel": "faster-whisper-small",
+  "durationSeconds": 92.0,
+  "audioSha256": "fc0aa5d3403f86223bbdde0a967c6ffc6cee2524fc996110f385ac8a4e73be6c",
+  "note": "Transcripción automática del MP3 exacto, revisada con una segunda pasada y la letra anterior donde coincide. Los tramos de reconocimiento dudoso siguen pendientes de escucha humana.",
+  "lyrics": [
+    {
+      "text": "Si queremos nuestros planes transformar.",
+      "start": 8.66,
+      "end": 12.38,
+      "words": [
+        {
+          "from": 0,
+          "to": 2,
+          "start": 8.66,
+          "end": 9.6
+        },
+        {
+          "from": 3,
+          "to": 11,
+          "start": 9.6,
+          "end": 10.24
+        },
+        {
+          "from": 12,
+          "to": 20,
+          "start": 10.24,
+          "end": 10.76
+        },
+        {
+          "from": 21,
+          "to": 27,
+          "start": 10.76,
+          "end": 11.24
+        },
+        {
+          "from": 28,
+          "to": 40,
+          "start": 11.24,
+          "end": 12.38
+        }
+      ],
+      "sourceLine": 1
+    },
+    {
+      "text": "¡Aplaudir!",
+      "start": 12.44,
+      "end": 13.12,
+      "words": [
+        {
+          "from": 0,
+          "to": 10,
+          "start": 12.44,
+          "end": 13.12
+        }
+      ],
+      "sourceLine": 2
+    },
+    {
+      "text": "Si queremos nuestros planes transformar.",
+      "start": 13.38,
+      "end": 16.18,
+      "words": [
+        {
+          "from": 0,
+          "to": 2,
+          "start": 13.38,
+          "end": 13.6
+        },
+        {
+          "from": 3,
+          "to": 11,
+          "start": 13.6,
+          "end": 14.16
+        },
+        {
+          "from": 12,
+          "to": 20,
+          "start": 14.16,
+          "end": 14.72
+        },
+        {
+          "from": 21,
+          "to": 27,
+          "start": 14.72,
+          "end": 15.22
+        },
+        {
+          "from": 28,
+          "to": 40,
+          "start": 15.22,
+          "end": 16.18
+        }
+      ],
+      "sourceLine": 3
+    },
+    {
+      "text": "¡Aplaudir!",
+      "start": 16.42,
+      "end": 17.12,
+      "words": [
+        {
+          "from": 0,
+          "to": 10,
+          "start": 16.42,
+          "end": 17.12
+        }
+      ],
+      "sourceLine": 4
+    },
+    {
+      "text": "Si nos damos una mano y entre",
+      "start": 17.44,
+      "end": 19.76,
+      "words": [
+        {
+          "from": 0,
+          "to": 2,
+          "start": 17.44,
+          "end": 17.64
+        },
+        {
+          "from": 3,
+          "to": 6,
+          "start": 17.64,
+          "end": 17.9
+        },
+        {
+          "from": 7,
+          "to": 12,
+          "start": 17.9,
+          "end": 18.26
+        },
+        {
+          "from": 13,
+          "to": 16,
+          "start": 18.26,
+          "end": 18.8
+        },
+        {
+          "from": 17,
+          "to": 21,
+          "start": 18.8,
+          "end": 19.26
+        },
+        {
+          "from": 22,
+          "to": 23,
+          "start": 19.26,
+          "end": 19.5
+        },
+        {
+          "from": 24,
+          "to": 29,
+          "start": 19.5,
+          "end": 19.76
+        }
+      ],
+      "sourceLine": 5
+    },
+    {
+      "text": "todos colaboramos nuestros planes juntos vamos a",
+      "start": 19.76,
+      "end": 23.64,
+      "words": [
+        {
+          "from": 0,
+          "to": 5,
+          "start": 19.76,
+          "end": 20.22
+        },
+        {
+          "from": 6,
+          "to": 17,
+          "start": 20.22,
+          "end": 21.22
+        },
+        {
+          "from": 18,
+          "to": 26,
+          "start": 21.22,
+          "end": 21.68
+        },
+        {
+          "from": 27,
+          "to": 33,
+          "start": 21.68,
+          "end": 22.24
+        },
+        {
+          "from": 34,
+          "to": 40,
+          "start": 22.24,
+          "end": 22.64
+        },
+        {
+          "from": 41,
+          "to": 46,
+          "start": 22.64,
+          "end": 23.22
+        },
+        {
+          "from": 47,
+          "to": 48,
+          "start": 23.22,
+          "end": 23.64
+        }
+      ],
+      "sourceLine": 6
+    },
+    {
+      "text": "lograr.",
+      "start": 23.64,
+      "end": 24.34,
+      "words": [
+        {
+          "from": 0,
+          "to": 7,
+          "start": 23.64,
+          "end": 24.34
+        }
+      ],
+      "sourceLine": 7
+    },
+    {
+      "text": "Si nos damos una mano y entre",
+      "start": 24.6,
+      "end": 27.76,
+      "words": [
+        {
+          "from": 0,
+          "to": 2,
+          "start": 24.6,
+          "end": 25.56
+        },
+        {
+          "from": 3,
+          "to": 6,
+          "start": 25.56,
+          "end": 25.88
+        },
+        {
+          "from": 7,
+          "to": 12,
+          "start": 25.88,
+          "end": 26.28
+        },
+        {
+          "from": 13,
+          "to": 16,
+          "start": 26.28,
+          "end": 26.76
+        },
+        {
+          "from": 17,
+          "to": 21,
+          "start": 26.76,
+          "end": 27.3
+        },
+        {
+          "from": 22,
+          "to": 23,
+          "start": 27.3,
+          "end": 27.54
+        },
+        {
+          "from": 24,
+          "to": 29,
+          "start": 27.54,
+          "end": 27.76
+        }
+      ],
+      "sourceLine": 8
+    },
+    {
+      "text": "todos colaboramos nuestros planes juntos vamos a",
+      "start": 27.76,
+      "end": 31.66,
+      "words": [
+        {
+          "from": 0,
+          "to": 5,
+          "start": 27.76,
+          "end": 28.22
+        },
+        {
+          "from": 6,
+          "to": 17,
+          "start": 28.22,
+          "end": 29.28
+        },
+        {
+          "from": 18,
+          "to": 26,
+          "start": 29.28,
+          "end": 29.7
+        },
+        {
+          "from": 27,
+          "to": 33,
+          "start": 29.7,
+          "end": 30.22
+        },
+        {
+          "from": 34,
+          "to": 40,
+          "start": 30.22,
+          "end": 30.64
+        },
+        {
+          "from": 41,
+          "to": 46,
+          "start": 30.64,
+          "end": 31.16
+        },
+        {
+          "from": 47,
+          "to": 48,
+          "start": 31.16,
+          "end": 31.66
+        }
+      ],
+      "sourceLine": 9
+    },
+    {
+      "text": "lograr.",
+      "start": 31.66,
+      "end": 32.4,
+      "words": [
+        {
+          "from": 0,
+          "to": 7,
+          "start": 31.66,
+          "end": 32.4
+        }
+      ],
+      "sourceLine": 10
+    },
+    {
+      "text": "Si queremos cada día mejorar ¡A saltar!",
+      "start": 32.9,
+      "end": 37.3,
+      "words": [
+        {
+          "from": 0,
+          "to": 2,
+          "start": 32.9,
+          "end": 33.52
+        },
+        {
+          "from": 3,
+          "to": 11,
+          "start": 33.52,
+          "end": 34.22
+        },
+        {
+          "from": 12,
+          "to": 16,
+          "start": 34.22,
+          "end": 34.64
+        },
+        {
+          "from": 17,
+          "to": 20,
+          "start": 34.64,
+          "end": 35.16
+        },
+        {
+          "from": 21,
+          "to": 28,
+          "start": 35.16,
+          "end": 36.1
+        },
+        {
+          "from": 29,
+          "to": 31,
+          "start": 36.1,
+          "end": 36.367
+        },
+        {
+          "from": 32,
+          "to": 39,
+          "start": 36.367,
+          "end": 37.3
+        }
+      ],
+      "sourceLine": 11,
+      "reviewRequired": true,
+      "timingSource": "asr-with-local-word-estimates"
+    },
+    {
+      "text": "Si queremos cada día mejorar ¡A saltar!",
+      "start": 37.3,
+      "end": 41.36,
+      "words": [
+        {
+          "from": 0,
+          "to": 2,
+          "start": 37.3,
+          "end": 37.56
+        },
+        {
+          "from": 3,
+          "to": 11,
+          "start": 37.56,
+          "end": 38.2
+        },
+        {
+          "from": 12,
+          "to": 16,
+          "start": 38.2,
+          "end": 38.64
+        },
+        {
+          "from": 17,
+          "to": 20,
+          "start": 38.64,
+          "end": 39.16
+        },
+        {
+          "from": 21,
+          "to": 28,
+          "start": 39.16,
+          "end": 40.1
+        },
+        {
+          "from": 29,
+          "to": 31,
+          "start": 40.1,
+          "end": 40.38
+        },
+        {
+          "from": 32,
+          "to": 39,
+          "start": 40.38,
+          "end": 41.36
+        }
+      ],
+      "sourceLine": 12,
+      "reviewRequired": true,
+      "timingSource": "asr-with-local-word-estimates"
+    },
+    {
+      "text": "Emprendemos,",
+      "start": 41.36,
+      "end": 42.3,
+      "words": [
+        {
+          "from": 0,
+          "to": 12,
+          "start": 41.36,
+          "end": 42.3
+        }
+      ],
+      "sourceLine": 13
+    },
+    {
+      "text": "aprendemos Y entre todos nos unimos Nuestra",
+      "start": 42.46,
+      "end": 45.84,
+      "words": [
+        {
+          "from": 0,
+          "to": 10,
+          "start": 42.46,
+          "end": 43.34
+        },
+        {
+          "from": 11,
+          "to": 12,
+          "start": 43.34,
+          "end": 43.52
+        },
+        {
+          "from": 13,
+          "to": 18,
+          "start": 43.52,
+          "end": 43.76
+        },
+        {
+          "from": 19,
+          "to": 24,
+          "start": 43.76,
+          "end": 44.34
+        },
+        {
+          "from": 25,
+          "to": 28,
+          "start": 44.34,
+          "end": 44.6
+        },
+        {
+          "from": 29,
+          "to": 35,
+          "start": 44.6,
+          "end": 45.32
+        },
+        {
+          "from": 36,
+          "to": 43,
+          "start": 45.32,
+          "end": 45.84
+        }
+      ],
+      "sourceLine": 14
+    },
+    {
+      "text": "mejor versión vamos a alcanzar Emprendemos,",
+      "start": 45.84,
+      "end": 50.3,
+      "words": [
+        {
+          "from": 0,
+          "to": 5,
+          "start": 45.84,
+          "end": 46.26
+        },
+        {
+          "from": 6,
+          "to": 13,
+          "start": 46.26,
+          "end": 46.78
+        },
+        {
+          "from": 14,
+          "to": 19,
+          "start": 46.78,
+          "end": 47.22
+        },
+        {
+          "from": 20,
+          "to": 21,
+          "start": 47.22,
+          "end": 47.58
+        },
+        {
+          "from": 22,
+          "to": 30,
+          "start": 47.58,
+          "end": 48.44
+        },
+        {
+          "from": 31,
+          "to": 43,
+          "start": 48.44,
+          "end": 50.3
+        }
+      ],
+      "sourceLine": 15
+    },
+    {
+      "text": "aprendemos Y entre todos nos unimos Nuestra",
+      "start": 50.5,
+      "end": 53.84,
+      "words": [
+        {
+          "from": 0,
+          "to": 10,
+          "start": 50.5,
+          "end": 51.3
+        },
+        {
+          "from": 11,
+          "to": 12,
+          "start": 51.3,
+          "end": 51.52
+        },
+        {
+          "from": 13,
+          "to": 18,
+          "start": 51.52,
+          "end": 51.76
+        },
+        {
+          "from": 19,
+          "to": 24,
+          "start": 51.76,
+          "end": 52.24
+        },
+        {
+          "from": 25,
+          "to": 28,
+          "start": 52.24,
+          "end": 52.58
+        },
+        {
+          "from": 29,
+          "to": 35,
+          "start": 52.58,
+          "end": 53.3
+        },
+        {
+          "from": 36,
+          "to": 43,
+          "start": 53.3,
+          "end": 53.84
+        }
+      ],
+      "sourceLine": 16
+    },
+    {
+      "text": "mejor versión vamos a alcanzar",
+      "start": 53.84,
+      "end": 56.38,
+      "words": [
+        {
+          "from": 0,
+          "to": 5,
+          "start": 53.84,
+          "end": 54.26
+        },
+        {
+          "from": 6,
+          "to": 13,
+          "start": 54.26,
+          "end": 54.82
+        },
+        {
+          "from": 14,
+          "to": 19,
+          "start": 54.82,
+          "end": 55.22
+        },
+        {
+          "from": 20,
+          "to": 21,
+          "start": 55.22,
+          "end": 55.58
+        },
+        {
+          "from": 22,
+          "to": 30,
+          "start": 55.58,
+          "end": 56.38
+        }
+      ],
+      "sourceLine": 17
+    },
+    {
+      "text": "Si queremos ser aliados de verdad,",
+      "start": 56.98,
+      "end": 60.08,
+      "words": [
+        {
+          "from": 0,
+          "to": 2,
+          "start": 56.98,
+          "end": 57.56
+        },
+        {
+          "from": 3,
+          "to": 11,
+          "start": 57.56,
+          "end": 58.24
+        },
+        {
+          "from": 12,
+          "to": 15,
+          "start": 58.24,
+          "end": 58.74
+        },
+        {
+          "from": 16,
+          "to": 23,
+          "start": 58.74,
+          "end": 59.34
+        },
+        {
+          "from": 24,
+          "to": 26,
+          "start": 59.34,
+          "end": 59.64
+        },
+        {
+          "from": 27,
+          "to": 34,
+          "start": 59.64,
+          "end": 60.08
+        }
+      ],
+      "sourceLine": 18
+    },
+    {
+      "text": "¡A gritar!",
+      "start": 60.42,
+      "end": 61.2,
+      "words": [
+        {
+          "from": 0,
+          "to": 2,
+          "start": 60.42,
+          "end": 60.593
+        },
+        {
+          "from": 3,
+          "to": 10,
+          "start": 60.593,
+          "end": 61.2
+        }
+      ],
+      "sourceLine": 19,
+      "reviewRequired": true,
+      "timingSource": "asr-with-local-word-estimates"
+    },
+    {
+      "text": "Si queremos ser aliados de verdad,",
+      "start": 61.36,
+      "end": 64.02,
+      "words": [
+        {
+          "from": 0,
+          "to": 2,
+          "start": 61.36,
+          "end": 61.6
+        },
+        {
+          "from": 3,
+          "to": 11,
+          "start": 61.6,
+          "end": 62.22
+        },
+        {
+          "from": 12,
+          "to": 15,
+          "start": 62.22,
+          "end": 62.7
+        },
+        {
+          "from": 16,
+          "to": 23,
+          "start": 62.7,
+          "end": 63.32
+        },
+        {
+          "from": 24,
+          "to": 26,
+          "start": 63.32,
+          "end": 63.64
+        },
+        {
+          "from": 27,
+          "to": 34,
+          "start": 63.64,
+          "end": 64.02
+        }
+      ],
+      "sourceLine": 20
+    },
+    {
+      "text": "¡A gritar!",
+      "start": 64.44,
+      "end": 65.2,
+      "words": [
+        {
+          "from": 0,
+          "to": 2,
+          "start": 64.44,
+          "end": 64.609
+        },
+        {
+          "from": 3,
+          "to": 10,
+          "start": 64.609,
+          "end": 65.2
+        }
+      ],
+      "sourceLine": 21,
+      "reviewRequired": true,
+      "timingSource": "asr-with-local-word-estimates"
+    },
+    {
+      "text": "Juntitos trabajamos a los clientes,",
+      "start": 65.48,
+      "end": 68.36,
+      "words": [
+        {
+          "from": 0,
+          "to": 8,
+          "start": 65.48,
+          "end": 66.22
+        },
+        {
+          "from": 9,
+          "to": 19,
+          "start": 66.22,
+          "end": 67.32
+        },
+        {
+          "from": 20,
+          "to": 21,
+          "start": 67.32,
+          "end": 67.66
+        },
+        {
+          "from": 22,
+          "to": 25,
+          "start": 67.66,
+          "end": 67.84
+        },
+        {
+          "from": 26,
+          "to": 35,
+          "start": 67.84,
+          "end": 68.36
+        }
+      ],
+      "sourceLine": 22,
+      "reviewRequired": true,
+      "timingSource": "asr-with-local-word-estimates"
+    },
+    {
+      "text": "apoyamos.",
+      "start": 68.46,
+      "end": 69.28,
+      "words": [
+        {
+          "from": 0,
+          "to": 9,
+          "start": 68.46,
+          "end": 69.28
+        }
+      ],
+      "sourceLine": 23
+    },
+    {
+      "text": "Y sus planes ayudamos a lograr.",
+      "start": 69.46,
+      "end": 72.22,
+      "words": [
+        {
+          "from": 0,
+          "to": 1,
+          "start": 69.46,
+          "end": 69.64
+        },
+        {
+          "from": 2,
+          "to": 5,
+          "start": 69.64,
+          "end": 69.86
+        },
+        {
+          "from": 6,
+          "to": 12,
+          "start": 69.86,
+          "end": 70.2
+        },
+        {
+          "from": 13,
+          "to": 21,
+          "start": 70.2,
+          "end": 71.26
+        },
+        {
+          "from": 22,
+          "to": 23,
+          "start": 71.26,
+          "end": 71.64
+        },
+        {
+          "from": 24,
+          "to": 31,
+          "start": 71.64,
+          "end": 72.22
+        }
+      ],
+      "sourceLine": 24
+    },
+    {
+      "text": "Juntitos trabajamos a los clientes,",
+      "start": 72.72,
+      "end": 76.36,
+      "words": [
+        {
+          "from": 0,
+          "to": 8,
+          "start": 72.72,
+          "end": 74.24
+        },
+        {
+          "from": 9,
+          "to": 19,
+          "start": 74.24,
+          "end": 75.3
+        },
+        {
+          "from": 20,
+          "to": 21,
+          "start": 75.3,
+          "end": 75.66
+        },
+        {
+          "from": 22,
+          "to": 25,
+          "start": 75.66,
+          "end": 75.82
+        },
+        {
+          "from": 26,
+          "to": 35,
+          "start": 75.82,
+          "end": 76.36
+        }
+      ],
+      "sourceLine": 25,
+      "reviewRequired": true,
+      "timingSource": "asr-with-local-word-estimates"
+    },
+    {
+      "text": "apoyamos.",
+      "start": 76.54,
+      "end": 77.24,
+      "words": [
+        {
+          "from": 0,
+          "to": 9,
+          "start": 76.54,
+          "end": 77.24
+        }
+      ],
+      "sourceLine": 26
+    },
+    {
+      "text": "Y sus planes ayudamos a lograr.",
+      "start": 77.52,
+      "end": 80.2,
+      "words": [
+        {
+          "from": 0,
+          "to": 1,
+          "start": 77.52,
+          "end": 77.6
+        },
+        {
+          "from": 2,
+          "to": 5,
+          "start": 77.6,
+          "end": 77.8
+        },
+        {
+          "from": 6,
+          "to": 12,
+          "start": 77.8,
+          "end": 78.16
+        },
+        {
+          "from": 13,
+          "to": 21,
+          "start": 78.16,
+          "end": 79.24
+        },
+        {
+          "from": 22,
+          "to": 23,
+          "start": 79.24,
+          "end": 79.62
+        },
+        {
+          "from": 24,
+          "to": 31,
+          "start": 79.62,
+          "end": 80.2
+        }
+      ],
+      "sourceLine": 27
+    },
+    {
+      "text": "¡A lograr!",
+      "start": 80.44,
+      "end": 81.08,
+      "words": [
+        {
+          "from": 0,
+          "to": 2,
+          "start": 80.44,
+          "end": 80.582
+        },
+        {
+          "from": 3,
+          "to": 10,
+          "start": 80.582,
+          "end": 81.08
+        }
+      ],
+      "sourceLine": 28,
+      "reviewRequired": true,
+      "timingSource": "asr-with-local-word-estimates"
+    }
+  ]
+}

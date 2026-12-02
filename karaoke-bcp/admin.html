@@ -11,7 +11,7 @@
 </style>
   <link rel="stylesheet" href="./device-menu.css?v=20261030-5">
   <script type="module" src="./device-menu.js?v=20261030-5"></script>
-  <meta name="karaoke-build" content="1178f0a57a7c5de5cfd7">
+  <meta name="karaoke-build" content="bf49036dc48be9b088d3">
 </head>
 <body>
 <div class="wrap">
@@ -38,7 +38,7 @@
   <div class="hint">En la PC conectada a la TV abre el Player y pulsa “Activar audio” una vez. Después este panel o el celular pueden enviar órdenes a la misma sala.</div>
 </div>
 <script type="module">
-import { roomFromUrl, subscribeRoom, sendCommand, getSong, getVersion, controllerUrl, playerUrl } from "./shared.js?v=20261127-2";
+import { roomFromUrl, subscribeRoom, sendCommand, getSong, getVersion, controllerUrl, playerUrl } from "./shared.js?v=20261202-1";
 const room=roomFromUrl(),$=s=>document.querySelector(s);
 $("#room").textContent=room;
 $("#openController").href=controllerUrl(room);

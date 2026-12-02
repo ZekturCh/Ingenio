@@ -1,0 +1,38 @@
+[
+  {
+    "id": "jingle-bells-punk",
+    "title": "Jingle Bells",
+    "style": "Punk",
+    "sourceName": "BCP Cuylandia 2026_Samay_Jingle Bells_PUNK_2.mp3",
+    "durationSeconds": 98.90108333333333,
+    "audioSha256": "edd7da9990add99d53f6d8913eafa6bf39867a7ea530cd5853b8853d63443cae",
+    "phraseCount": 31,
+    "wordCount": 108,
+    "estimatedWords": 17,
+    "reviewRequired": true
+  },
+  {
+    "id": "aplaudir-infantil",
+    "title": "Si tú tienes muchas ganas de aplaudir",
+    "style": "Infantil",
+    "sourceName": "BCP Cuylandia 2026_Samay_Si tú tienes muchas ganas de aplaudir_INFANTIL_2.mp3",
+    "durationSeconds": 92.0,
+    "audioSha256": "fc0aa5d3403f86223bbdde0a967c6ffc6cee2524fc996110f385ac8a4e73be6c",
+    "phraseCount": 28,
+    "wordCount": 124,
+    "estimatedWords": 12,
+    "reviewRequired": true
+  },
+  {
+    "id": "estrellita-pop-rock",
+    "title": "Estrellita, ¿dónde estás?",
+    "style": "Pop rock",
+    "sourceName": "UntitBCP Cuylandia 2026_Samay_Estrellita dónde estás_POP ROCK_2.mp3",
+    "durationSeconds": 55.5,
+    "audioSha256": "7370a719735774832ff5c80ad89b91de1c66cffafe84298d64b9fcbf9c8109e3",
+    "phraseCount": 14,
+    "wordCount": 47,
+    "estimatedWords": 2,
+    "reviewRequired": true
+  }
+]

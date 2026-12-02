@@ -1,11 +1,11 @@
 {
-  "version": "1178f0a57a7c5de5cfd7",
-  "totalBytes": 5602433,
+  "version": "bf49036dc48be9b088d3",
+  "totalBytes": 13428549,
   "assets": [
     {
       "url": "admin.html",
       "size": 5605,
-      "sha256": "7ac54791c9c60621e687451533fa281fb0ce1427d13ef464b4a0385c50673a4e"
+      "sha256": "321275058cd725910f4be4ad826172f7904200d4936998450e0c2bdaf3bf3e8f"
     },
     {
       "url": "assets/audio/bluetooth-calibration.wav",
@@ -179,13 +179,13 @@
     },
     {
       "url": "controller.js",
-      "size": 7475,
-      "sha256": "532ec7f7d8b91a17431b9002b07dc3720bedf4f3d742508a97020bf289d857a0"
+      "size": 7466,
+      "sha256": "f9b9ad4062a4595333c24513a5538b59320f8cfc56b8233a8db04ec2d3ad5d33"
     },
     {
       "url": "cuylandia.css",
-      "size": 9681,
-      "sha256": "f19ce7831c1107bb8c1a800bba9d6a6184f15a3fe323bcd81241e1734437a9ed"
+      "size": 9764,
+      "sha256": "0abf2581cf5c1b45c2a5acc3ae834fc2a9339907440c1eba38fc77d1c95ed3a9"
     },
     {
       "url": "device-menu.css",
@@ -200,7 +200,7 @@
     {
       "url": "index.html",
       "size": 2819,
-      "sha256": "5dc12b7628d787692c5f762c7c87aaaf2a2975350ef030517987dc9a8120acca"
+      "sha256": "9a13cddc87ada374f054374cd08dea9cec29f9109c4af01c347fb9247bb5acb6"
     },
     {
       "url": "karaoke.css",
@@ -230,42 +230,72 @@
     {
       "url": "player-entry.js",
       "size": 72,
-      "sha256": "02654725f0f748c313282a5f9b503e816f926ae6bbc1a45ad50cfa0cb2dbbf3b"
+      "sha256": "4bd3ee6d2e816f995d692537cad8dd8678b19fc39324db6cac6820c62ebb222d"
     },
     {
       "url": "player.html",
-      "size": 4309,
-      "sha256": "196718a57c4a7e52f299db5c8f4cddab8011ef423265193fbb844b5c13e5efb1"
+      "size": 4315,
+      "sha256": "8fcf8b9a4925efa388b6db80405a0a76ab579f2db370a6ebb54307e1aa548467"
     },
     {
       "url": "player.js",
       "size": 17939,
-      "sha256": "0a3a5ab5b207b4a014edfde4ba33ede8987dc1d64b2abf22b35b01c5cb85c25c"
+      "sha256": "9bd261385976dfb8dfd52b7cf906920c58308e40fc5ddb8fa72e6f37fee99961"
     },
     {
       "url": "shared.js",
       "size": 5422,
-      "sha256": "fd4d2472e7c9a27068e4ea9fd97812ecce4eb960f9b5924978976b595d111749"
+      "sha256": "65fc6c5db37f6f36224ae868c6554b30d142154975110fc96350d9053deccc66"
     },
     {
-      "url": "songs/bells-samay/audio.mp3",
-      "size": 2071220,
-      "sha256": "eedcb232a50c70b3851e7ba0052df463a5f445246b6966c08e7352e8b5ed8ba2"
+      "url": "songs/aplaudir-infantil/audio.mp3",
+      "size": 3682560,
+      "sha256": "fc0aa5d3403f86223bbdde0a967c6ffc6cee2524fc996110f385ac8a4e73be6c"
     },
     {
-      "url": "songs/bells-samay/letra.txt",
-      "size": 484,
-      "sha256": "c89c4190b8cf3f5fabfab23c6df59a6c2abb596d83ff7a991f8bde29baa5f987"
+      "url": "songs/aplaudir-infantil/letra.txt",
+      "size": 804,
+      "sha256": "c151e675386e6637eaa7a6bc2932d6846bb77b7bf35c692859c3b4f002fe071e"
     },
     {
-      "url": "songs/bells-samay/lyrics-timed.json",
-      "size": 12954,
-      "sha256": "029fd40d9a6b2bedbea3c4fc1e349bbf76a19befa1451b3881354e65ed93d9a6"
+      "url": "songs/aplaudir-infantil/lyrics-timed.json",
+      "size": 19001,
+      "sha256": "5f9b54a4d2d4de46005fc67da6f5b961b69ddb7d52c0943c619ff7294c1ced83"
     },
     {
       "url": "songs/catalog.js",
-      "size": 789,
-      "sha256": "d4a0c964c2579cadddced69a2a234cc23b0b30951afaf8d2517762573a68375c"
+      "size": 2293,
+      "sha256": "a336b7dae147d6cc90f61fb5b68c073e9ef40733ca97128c65f6981a3ab7afd9"
+    },
+    {
+      "url": "songs/estrellita-pop-rock/audio.mp3",
+      "size": 2222400,
+      "sha256": "7370a719735774832ff5c80ad89b91de1c66cffafe84298d64b9fcbf9c8109e3"
+    },
+    {
+      "url": "songs/estrellita-pop-rock/letra.txt",
+      "size": 307,
+      "sha256": "a0a18761cd4489f7ba3617a168e3c1ccb5ea2154699be238a3331e902ffcf8b8"
+    },
+    {
+      "url": "songs/estrellita-pop-rock/lyrics-timed.json",
+      "size": 7828,
+      "sha256": "79b07670bf875227fab3ab07498150e9e5128229d4d3e4ebd1e795e27c57357f"
+    },
+    {
+      "url": "songs/jingle-bells-punk/audio.mp3",
+      "size": 3958080,
+      "sha256": "edd7da9990add99d53f6d8913eafa6bf39867a7ea530cd5853b8853d63443cae"
+    },
+    {
+      "url": "songs/jingle-bells-punk/letra.txt",
+      "size": 635,
+      "sha256": "76e851e8ba24abaaf1ca440396579ddff8269d1b2694916b3c8cfa6dec3820b3"
+    },
+    {
+      "url": "songs/jingle-bells-punk/lyrics-timed.json",
+      "size": 17575,
+      "sha256": "0338d988f8298e4c2fad9e19240137d308bdd0fc2e783e72cda4eeace26428d4"
     },
     {
       "url": "timing-editor.css",
@@ -275,12 +305,12 @@
     {
       "url": "timing-editor.html",
       "size": 3355,
-      "sha256": "c61d178ca1043c62dd362f3f9a2d52dd1f5dc2c9a239ada439f6bf1aa2aac98c"
+      "sha256": "9253ec9ef0e432fca896a0619f72551ff3fabf37a96feae0f4f7ce2f4635632a"
     },
     {
       "url": "timing-editor.js",
       "size": 11040,
-      "sha256": "fbe476331d09618292e16082320c2e50846218404ad12e0e6c081576137fd9d4"
+      "sha256": "5cd2125573a31026b2ff27441c08845fea1985289c8d195f6b083cce1c65f309"
     },
     {
       "url": "track-timing.js",

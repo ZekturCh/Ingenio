@@ -1,4 +1,4 @@
-import { SONGS } from "./songs/catalog.js?v=20261127-2";
+import { SONGS } from "./songs/catalog.js?v=20261202-1";
 export { SONGS };
 
 const firebaseConfig = {

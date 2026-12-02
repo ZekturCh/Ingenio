@@ -9,7 +9,7 @@ async function main() {
   const { SONGS } = await load('songs/catalog.js');
   const { parseText, timedLyrics } = await load('lyrics.js');
   assert.equal(new Set(SONGS.map(song => song.id)).size, SONGS.length);
-  assert.equal(SONGS.length, 1);
+  assert.equal(SONGS.length, 3);
   const pending = SONGS.filter(song => !song.enabled);
   assert.equal(pending.length, 0);
   for (const song of SONGS) {
@@ -22,9 +22,9 @@ async function main() {
     assert.deepEqual(song.versions, []);
     assert.deepEqual(JSON.parse(fs.readFileSync(path.join(root, song.lyrics), "utf8")).lyrics, []);
   }
-  assert.equal(SONGS.filter(song => song.lyricsStatus === "estimated").length, 1);
+  assert.equal(SONGS.filter(song => song.lyricsStatus === "estimated").length, 3);
   const enabled = SONGS.filter(song => song.enabled);
-  assert.equal(enabled.length, 1);
+  assert.equal(enabled.length, 3);
   for (const song of enabled) {
     assert.ok(fs.statSync(path.join(root, song.audio)).size > 100000);
     const data = JSON.parse(fs.readFileSync(path.join(root, song.lyrics), 'utf8'));
@@ -65,6 +65,6 @@ async function main() {
   assert.throws(() => timedLyrics([{text:'A',time:2},{text:'B',time:1}], 5));
   assert.throws(() => timedLyrics([{text:'A',time:2},{text:'B',time:2}], 5));
   assert.throws(() => timedLyrics([{text:'A',time:0}], NaN));
-  console.log('Catalog: 1 active track; exact audio hashes, ordered cues, word clocks and versions passed.');
+  console.log('Catalog: 3 active tracks; exact audio hashes, ordered cues, word clocks and versions passed.');
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });

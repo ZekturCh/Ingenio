@@ -1,0 +1,410 @@
+{
+  "songId": "estrellita-pop-rock",
+  "status": "estimated",
+  "reviewRequired": true,
+  "method": "local-asr-transcription",
+  "alignmentModel": "faster-whisper-small",
+  "durationSeconds": 55.5,
+  "audioSha256": "7370a719735774832ff5c80ad89b91de1c66cffafe84298d64b9fcbf9c8109e3",
+  "note": "Transcripción automática del MP3 exacto, revisada con una segunda pasada y la letra anterior donde coincide. Los tramos de reconocimiento dudoso siguen pendientes de escucha humana.",
+  "lyrics": [
+    {
+      "text": "Samay es transformación.",
+      "start": 5.64,
+      "end": 8.5,
+      "words": [
+        {
+          "from": 0,
+          "to": 5,
+          "start": 5.64,
+          "end": 6.72
+        },
+        {
+          "from": 6,
+          "to": 8,
+          "start": 6.72,
+          "end": 7.06
+        },
+        {
+          "from": 9,
+          "to": 24,
+          "start": 7.06,
+          "end": 8.5
+        }
+      ],
+      "sourceLine": 1
+    },
+    {
+      "text": "Es nuestra inspiración.",
+      "start": 8.68,
+      "end": 11.42,
+      "words": [
+        {
+          "from": 0,
+          "to": 2,
+          "start": 8.68,
+          "end": 9.34
+        },
+        {
+          "from": 3,
+          "to": 10,
+          "start": 9.34,
+          "end": 9.9
+        },
+        {
+          "from": 11,
+          "to": 23,
+          "start": 9.9,
+          "end": 11.42
+        }
+      ],
+      "sourceLine": 2
+    },
+    {
+      "text": "Nuestra forma de actuar,",
+      "start": 11.74,
+      "end": 14.56,
+      "words": [
+        {
+          "from": 0,
+          "to": 7,
+          "start": 11.74,
+          "end": 12.52
+        },
+        {
+          "from": 8,
+          "to": 13,
+          "start": 12.52,
+          "end": 13.1
+        },
+        {
+          "from": 14,
+          "to": 16,
+          "start": 13.1,
+          "end": 13.66
+        },
+        {
+          "from": 17,
+          "to": 24,
+          "start": 13.66,
+          "end": 14.56
+        }
+      ],
+      "sourceLine": 3
+    },
+    {
+      "text": "de aprender y colaborar.",
+      "start": 15.0,
+      "end": 17.4,
+      "words": [
+        {
+          "from": 0,
+          "to": 2,
+          "start": 15.0,
+          "end": 15.08
+        },
+        {
+          "from": 3,
+          "to": 11,
+          "start": 15.08,
+          "end": 15.72
+        },
+        {
+          "from": 12,
+          "to": 13,
+          "start": 15.72,
+          "end": 16.26
+        },
+        {
+          "from": 14,
+          "to": 24,
+          "start": 16.26,
+          "end": 17.4
+        }
+      ],
+      "sourceLine": 4
+    },
+    {
+      "text": "Samay.",
+      "start": 17.6,
+      "end": 18.66,
+      "words": [
+        {
+          "from": 0,
+          "to": 6,
+          "start": 17.6,
+          "end": 18.66
+        }
+      ],
+      "sourceLine": 5
+    },
+    {
+      "text": "Samay.",
+      "start": 18.92,
+      "end": 19.88,
+      "words": [
+        {
+          "from": 0,
+          "to": 6,
+          "start": 18.92,
+          "end": 19.88
+        }
+      ],
+      "sourceLine": 6
+    },
+    {
+      "text": "En nuestros clientes hay que pensar.",
+      "start": 20.34,
+      "end": 22.66,
+      "words": [
+        {
+          "from": 0,
+          "to": 2,
+          "start": 20.34,
+          "end": 20.4
+        },
+        {
+          "from": 3,
+          "to": 11,
+          "start": 20.4,
+          "end": 20.6
+        },
+        {
+          "from": 12,
+          "to": 20,
+          "start": 20.6,
+          "end": 21.56
+        },
+        {
+          "from": 21,
+          "to": 24,
+          "start": 21.56,
+          "end": 22.0
+        },
+        {
+          "from": 25,
+          "to": 28,
+          "start": 22.0,
+          "end": 22.18
+        },
+        {
+          "from": 29,
+          "to": 36,
+          "start": 22.18,
+          "end": 22.66
+        }
+      ],
+      "sourceLine": 7
+    },
+    {
+      "text": "Samay.",
+      "start": 23.6,
+      "end": 24.68,
+      "words": [
+        {
+          "from": 0,
+          "to": 6,
+          "start": 23.6,
+          "end": 24.68
+        }
+      ],
+      "sourceLine": 8
+    },
+    {
+      "text": "Samay.",
+      "start": 24.98,
+      "end": 25.88,
+      "words": [
+        {
+          "from": 0,
+          "to": 6,
+          "start": 24.98,
+          "end": 25.88
+        }
+      ],
+      "sourceLine": 9
+    },
+    {
+      "text": "En nuestros clientes hay que pensar.",
+      "start": 26.28,
+      "end": 28.84,
+      "words": [
+        {
+          "from": 0,
+          "to": 2,
+          "start": 26.28,
+          "end": 26.38
+        },
+        {
+          "from": 3,
+          "to": 11,
+          "start": 26.38,
+          "end": 26.64
+        },
+        {
+          "from": 12,
+          "to": 20,
+          "start": 26.64,
+          "end": 27.6
+        },
+        {
+          "from": 21,
+          "to": 24,
+          "start": 27.6,
+          "end": 27.98
+        },
+        {
+          "from": 25,
+          "to": 28,
+          "start": 27.98,
+          "end": 28.16
+        },
+        {
+          "from": 29,
+          "to": 36,
+          "start": 28.16,
+          "end": 28.84
+        }
+      ],
+      "sourceLine": 10
+    },
+    {
+      "text": "Con el cliente hay que estar.",
+      "start": 29.62,
+      "end": 32.56,
+      "words": [
+        {
+          "from": 0,
+          "to": 3,
+          "start": 29.62,
+          "end": 30.32
+        },
+        {
+          "from": 4,
+          "to": 6,
+          "start": 30.32,
+          "end": 30.62
+        },
+        {
+          "from": 7,
+          "to": 14,
+          "start": 30.62,
+          "end": 31.3
+        },
+        {
+          "from": 15,
+          "to": 18,
+          "start": 31.3,
+          "end": 31.72
+        },
+        {
+          "from": 19,
+          "to": 22,
+          "start": 31.72,
+          "end": 31.92
+        },
+        {
+          "from": 23,
+          "to": 29,
+          "start": 31.92,
+          "end": 32.56
+        }
+      ],
+      "sourceLine": 11
+    },
+    {
+      "text": "Y seguros al actuar.",
+      "start": 32.82,
+      "end": 35.46,
+      "words": [
+        {
+          "from": 0,
+          "to": 1,
+          "start": 32.82,
+          "end": 33.16
+        },
+        {
+          "from": 2,
+          "to": 9,
+          "start": 33.16,
+          "end": 34.2
+        },
+        {
+          "from": 10,
+          "to": 12,
+          "start": 34.2,
+          "end": 34.84
+        },
+        {
+          "from": 13,
+          "to": 20,
+          "start": 34.84,
+          "end": 35.46
+        }
+      ],
+      "sourceLine": 12
+    },
+    {
+      "text": "Emprendemos sin temor.",
+      "start": 36.1,
+      "end": 38.56,
+      "words": [
+        {
+          "from": 0,
+          "to": 11,
+          "start": 36.1,
+          "end": 37.26
+        },
+        {
+          "from": 12,
+          "to": 15,
+          "start": 37.26,
+          "end": 37.74
+        },
+        {
+          "from": 16,
+          "to": 22,
+          "start": 37.74,
+          "end": 38.56
+        }
+      ],
+      "sourceLine": 13,
+      "reviewRequired": true,
+      "timingSource": "asr-with-local-word-estimates"
+    },
+    {
+      "text": "Dando nuestra mejor versión.",
+      "start": 38.66,
+      "end": 41.24,
+      "words": [
+        {
+          "from": 0,
+          "to": 5,
+          "start": 38.66,
+          "end": 39.36
+        },
+        {
+          "from": 6,
+          "to": 13,
+          "start": 39.36,
+          "end": 40.08
+        },
+        {
+          "from": 14,
+          "to": 19,
+          "start": 40.08,
+          "end": 40.74
+        },
+        {
+          "from": 20,
+          "to": 28,
+          "start": 40.74,
+          "end": 41.24
+        }
+      ],
+      "sourceLine": 14,
+      "reviewRequired": true,
+      "timingSource": "asr-with-local-word-estimates"
+    }
+  ]
+}

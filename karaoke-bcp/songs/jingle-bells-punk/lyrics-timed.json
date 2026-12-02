@@ -1,0 +1,926 @@
+{
+  "songId": "jingle-bells-punk",
+  "status": "estimated",
+  "reviewRequired": true,
+  "method": "local-asr-transcription",
+  "alignmentModel": "faster-whisper-small",
+  "durationSeconds": 98.90108333333333,
+  "audioSha256": "edd7da9990add99d53f6d8913eafa6bf39867a7ea530cd5853b8853d63443cae",
+  "note": "Transcripción automática del MP3 exacto, revisada con una segunda pasada y la letra anterior donde coincide. Los tramos de reconocimiento dudoso siguen pendientes de escucha humana.",
+  "lyrics": [
+    {
+      "text": "Queremos ayudar,",
+      "start": 6.82,
+      "end": 9.88,
+      "words": [
+        {
+          "from": 0,
+          "to": 8,
+          "start": 6.82,
+          "end": 8.452
+        },
+        {
+          "from": 9,
+          "to": 16,
+          "start": 8.452,
+          "end": 9.88
+        }
+      ],
+      "sourceLine": 1,
+      "reviewRequired": true,
+      "timingSource": "asr-with-local-word-estimates"
+    },
+    {
+      "text": "ser aliados hoy,",
+      "start": 10.5,
+      "end": 12.34,
+      "words": [
+        {
+          "from": 0,
+          "to": 3,
+          "start": 10.5,
+          "end": 10.88
+        },
+        {
+          "from": 4,
+          "to": 11,
+          "start": 10.88,
+          "end": 11.64
+        },
+        {
+          "from": 12,
+          "to": 16,
+          "start": 11.64,
+          "end": 12.34
+        }
+      ],
+      "sourceLine": 2
+    },
+    {
+      "text": "de los que están aquí,",
+      "start": 12.78,
+      "end": 14.84,
+      "words": [
+        {
+          "from": 0,
+          "to": 2,
+          "start": 12.78,
+          "end": 13.06
+        },
+        {
+          "from": 3,
+          "to": 6,
+          "start": 13.06,
+          "end": 13.38
+        },
+        {
+          "from": 7,
+          "to": 10,
+          "start": 13.38,
+          "end": 13.66
+        },
+        {
+          "from": 11,
+          "to": 16,
+          "start": 13.66,
+          "end": 14.14
+        },
+        {
+          "from": 17,
+          "to": 22,
+          "start": 14.14,
+          "end": 14.84
+        }
+      ],
+      "sourceLine": 3
+    },
+    {
+      "text": "de los clientes y el Perú.",
+      "start": 15.16,
+      "end": 17.9,
+      "words": [
+        {
+          "from": 0,
+          "to": 2,
+          "start": 15.16,
+          "end": 15.32
+        },
+        {
+          "from": 3,
+          "to": 6,
+          "start": 15.32,
+          "end": 15.62
+        },
+        {
+          "from": 7,
+          "to": 15,
+          "start": 15.62,
+          "end": 16.2
+        },
+        {
+          "from": 16,
+          "to": 17,
+          "start": 16.2,
+          "end": 16.6
+        },
+        {
+          "from": 18,
+          "to": 20,
+          "start": 16.6,
+          "end": 16.78
+        },
+        {
+          "from": 21,
+          "to": 26,
+          "start": 16.78,
+          "end": 17.9
+        }
+      ],
+      "sourceLine": 4,
+      "reviewRequired": true,
+      "timingSource": "asr-with-local-word-estimates"
+    },
+    {
+      "text": "Unidos al actuar,",
+      "start": 17.98,
+      "end": 19.96,
+      "words": [
+        {
+          "from": 0,
+          "to": 6,
+          "start": 17.98,
+          "end": 18.98
+        },
+        {
+          "from": 7,
+          "to": 9,
+          "start": 18.98,
+          "end": 19.4
+        },
+        {
+          "from": 10,
+          "to": 17,
+          "start": 19.4,
+          "end": 19.96
+        }
+      ],
+      "sourceLine": 5,
+      "reviewRequired": true,
+      "timingSource": "asr-with-local-word-estimates"
+    },
+    {
+      "text": "podemos construir y cada plan que nace",
+      "start": 20.76,
+      "end": 25.42,
+      "words": [
+        {
+          "from": 0,
+          "to": 7,
+          "start": 20.76,
+          "end": 21.46
+        },
+        {
+          "from": 8,
+          "to": 17,
+          "start": 21.46,
+          "end": 22.54
+        },
+        {
+          "from": 18,
+          "to": 19,
+          "start": 22.54,
+          "end": 23.62
+        },
+        {
+          "from": 20,
+          "to": 24,
+          "start": 23.62,
+          "end": 24.06
+        },
+        {
+          "from": 25,
+          "to": 29,
+          "start": 24.06,
+          "end": 24.5
+        },
+        {
+          "from": 30,
+          "to": 33,
+          "start": 24.5,
+          "end": 24.9
+        },
+        {
+          "from": 34,
+          "to": 38,
+          "start": 24.9,
+          "end": 25.42
+        }
+      ],
+      "sourceLine": 6
+    },
+    {
+      "text": "hoy lo vamos a cumplir.",
+      "start": 25.42,
+      "end": 28.3,
+      "words": [
+        {
+          "from": 0,
+          "to": 3,
+          "start": 25.42,
+          "end": 26.0
+        },
+        {
+          "from": 4,
+          "to": 6,
+          "start": 26.0,
+          "end": 26.24
+        },
+        {
+          "from": 7,
+          "to": 12,
+          "start": 26.24,
+          "end": 26.74
+        },
+        {
+          "from": 13,
+          "to": 14,
+          "start": 26.74,
+          "end": 27.24
+        },
+        {
+          "from": 15,
+          "to": 23,
+          "start": 27.24,
+          "end": 28.3
+        }
+      ],
+      "sourceLine": 7
+    },
+    {
+      "text": "Samay.",
+      "start": 28.98,
+      "end": 30.0,
+      "words": [
+        {
+          "from": 0,
+          "to": 6,
+          "start": 28.98,
+          "end": 30.0
+        }
+      ],
+      "sourceLine": 8
+    },
+    {
+      "text": "Samay.",
+      "start": 30.3,
+      "end": 31.3,
+      "words": [
+        {
+          "from": 0,
+          "to": 6,
+          "start": 30.3,
+          "end": 31.3
+        }
+      ],
+      "sourceLine": 9
+    },
+    {
+      "text": "Vamos a lograr.",
+      "start": 31.72,
+      "end": 33.92,
+      "words": [
+        {
+          "from": 0,
+          "to": 5,
+          "start": 31.72,
+          "end": 32.02
+        },
+        {
+          "from": 6,
+          "to": 7,
+          "start": 32.02,
+          "end": 32.54
+        },
+        {
+          "from": 8,
+          "to": 15,
+          "start": 32.54,
+          "end": 33.92
+        }
+      ],
+      "sourceLine": 10
+    },
+    {
+      "text": "Transformar tus planes hoy en una realidad.",
+      "start": 34.12,
+      "end": 38.26,
+      "words": [
+        {
+          "from": 0,
+          "to": 11,
+          "start": 34.12,
+          "end": 35.14
+        },
+        {
+          "from": 12,
+          "to": 15,
+          "start": 35.14,
+          "end": 35.44
+        },
+        {
+          "from": 16,
+          "to": 22,
+          "start": 35.44,
+          "end": 35.96
+        },
+        {
+          "from": 23,
+          "to": 26,
+          "start": 35.96,
+          "end": 36.5
+        },
+        {
+          "from": 27,
+          "to": 29,
+          "start": 36.5,
+          "end": 36.751
+        },
+        {
+          "from": 30,
+          "to": 33,
+          "start": 36.751,
+          "end": 37.129
+        },
+        {
+          "from": 34,
+          "to": 43,
+          "start": 37.129,
+          "end": 38.26
+        }
+      ],
+      "sourceLine": 11,
+      "reviewRequired": true,
+      "timingSource": "asr-with-local-word-estimates"
+    },
+    {
+      "text": "Samay.",
+      "start": 39.52,
+      "end": 40.54,
+      "words": [
+        {
+          "from": 0,
+          "to": 6,
+          "start": 39.52,
+          "end": 40.54
+        }
+      ],
+      "sourceLine": 12
+    },
+    {
+      "text": "Samay.",
+      "start": 40.84,
+      "end": 41.8,
+      "words": [
+        {
+          "from": 0,
+          "to": 6,
+          "start": 40.84,
+          "end": 41.8
+        }
+      ],
+      "sourceLine": 13
+    },
+    {
+      "text": "Vamos a avanzar.",
+      "start": 42.06,
+      "end": 44.62,
+      "words": [
+        {
+          "from": 0,
+          "to": 5,
+          "start": 42.06,
+          "end": 42.58
+        },
+        {
+          "from": 6,
+          "to": 7,
+          "start": 42.58,
+          "end": 43.14
+        },
+        {
+          "from": 8,
+          "to": 16,
+          "start": 43.14,
+          "end": 44.62
+        }
+      ],
+      "sourceLine": 14
+    },
+    {
+      "text": "Juntos compañeros,",
+      "start": 44.62,
+      "end": 46.72,
+      "words": [
+        {
+          "from": 0,
+          "to": 6,
+          "start": 44.62,
+          "end": 45.361
+        },
+        {
+          "from": 7,
+          "to": 18,
+          "start": 45.361,
+          "end": 46.72
+        }
+      ],
+      "sourceLine": 15,
+      "reviewRequired": true,
+      "timingSource": "asr-with-local-word-estimates"
+    },
+    {
+      "text": "los vamos a alcanzar podemos escuchar,",
+      "start": 46.96,
+      "end": 52.2,
+      "words": [
+        {
+          "from": 0,
+          "to": 3,
+          "start": 46.96,
+          "end": 47.32
+        },
+        {
+          "from": 4,
+          "to": 9,
+          "start": 47.32,
+          "end": 47.84
+        },
+        {
+          "from": 10,
+          "to": 11,
+          "start": 47.84,
+          "end": 48.3
+        },
+        {
+          "from": 12,
+          "to": 20,
+          "start": 48.3,
+          "end": 49.6
+        },
+        {
+          "from": 21,
+          "to": 28,
+          "start": 49.7,
+          "end": 50.38
+        },
+        {
+          "from": 29,
+          "to": 38,
+          "start": 50.38,
+          "end": 52.2
+        }
+      ],
+      "sourceLine": 16
+    },
+    {
+      "text": "también colaborar,",
+      "start": 52.22,
+      "end": 54.54,
+      "words": [
+        {
+          "from": 0,
+          "to": 7,
+          "start": 52.22,
+          "end": 52.9
+        },
+        {
+          "from": 8,
+          "to": 18,
+          "start": 52.9,
+          "end": 54.54
+        }
+      ],
+      "sourceLine": 17
+    },
+    {
+      "text": "con ideas innovando.",
+      "start": 54.74,
+      "end": 57.08,
+      "words": [
+        {
+          "from": 0,
+          "to": 3,
+          "start": 54.74,
+          "end": 55.02
+        },
+        {
+          "from": 4,
+          "to": 9,
+          "start": 55.02,
+          "end": 55.76
+        },
+        {
+          "from": 10,
+          "to": 20,
+          "start": 55.76,
+          "end": 57.08
+        }
+      ],
+      "sourceLine": 18
+    },
+    {
+      "text": "Los vamos a impulsar,",
+      "start": 57.64,
+      "end": 60.12,
+      "words": [
+        {
+          "from": 0,
+          "to": 3,
+          "start": 57.64,
+          "end": 57.94
+        },
+        {
+          "from": 4,
+          "to": 9,
+          "start": 57.94,
+          "end": 58.32
+        },
+        {
+          "from": 10,
+          "to": 11,
+          "start": 58.32,
+          "end": 58.82
+        },
+        {
+          "from": 12,
+          "to": 21,
+          "start": 58.82,
+          "end": 60.12
+        }
+      ],
+      "sourceLine": 19
+    },
+    {
+      "text": "hay tanto por hacer,",
+      "start": 60.24,
+      "end": 62.18,
+      "words": [
+        {
+          "from": 0,
+          "to": 3,
+          "start": 60.24,
+          "end": 60.56
+        },
+        {
+          "from": 4,
+          "to": 9,
+          "start": 60.56,
+          "end": 60.98
+        },
+        {
+          "from": 10,
+          "to": 13,
+          "start": 60.98,
+          "end": 61.68
+        },
+        {
+          "from": 14,
+          "to": 20,
+          "start": 61.68,
+          "end": 62.18
+        }
+      ],
+      "sourceLine": 20
+    },
+    {
+      "text": "un mundo por cambiar,",
+      "start": 62.84,
+      "end": 64.84,
+      "words": [
+        {
+          "from": 0,
+          "to": 2,
+          "start": 62.84,
+          "end": 63.26
+        },
+        {
+          "from": 3,
+          "to": 8,
+          "start": 63.26,
+          "end": 63.7
+        },
+        {
+          "from": 9,
+          "to": 12,
+          "start": 63.7,
+          "end": 64.18
+        },
+        {
+          "from": 13,
+          "to": 21,
+          "start": 64.18,
+          "end": 64.84
+        }
+      ],
+      "sourceLine": 21
+    },
+    {
+      "text": "y cada paso que hoy se da",
+      "start": 65.66,
+      "end": 67.94,
+      "words": [
+        {
+          "from": 0,
+          "to": 1,
+          "start": 65.66,
+          "end": 65.86
+        },
+        {
+          "from": 2,
+          "to": 6,
+          "start": 65.86,
+          "end": 66.28
+        },
+        {
+          "from": 7,
+          "to": 11,
+          "start": 66.28,
+          "end": 66.92
+        },
+        {
+          "from": 12,
+          "to": 15,
+          "start": 66.92,
+          "end": 67.226
+        },
+        {
+          "from": 16,
+          "to": 19,
+          "start": 67.226,
+          "end": 67.532
+        },
+        {
+          "from": 20,
+          "to": 22,
+          "start": 67.532,
+          "end": 67.736
+        },
+        {
+          "from": 23,
+          "to": 25,
+          "start": 67.736,
+          "end": 67.94
+        }
+      ],
+      "sourceLine": 22,
+      "reviewRequired": true,
+      "timingSource": "asr-with-local-word-estimates"
+    },
+    {
+      "text": "nos lleva a transformar.",
+      "start": 67.94,
+      "end": 70.46,
+      "words": [
+        {
+          "from": 0,
+          "to": 3,
+          "start": 67.94,
+          "end": 68.42
+        },
+        {
+          "from": 4,
+          "to": 9,
+          "start": 68.42,
+          "end": 68.94
+        },
+        {
+          "from": 10,
+          "to": 11,
+          "start": 68.94,
+          "end": 69.22
+        },
+        {
+          "from": 12,
+          "to": 24,
+          "start": 69.22,
+          "end": 70.46
+        }
+      ],
+      "sourceLine": 23
+    },
+    {
+      "text": "Samay,",
+      "start": 70.46,
+      "end": 72.38,
+      "words": [
+        {
+          "from": 0,
+          "to": 6,
+          "start": 70.46,
+          "end": 72.38
+        }
+      ],
+      "sourceLine": 24,
+      "reviewRequired": true,
+      "timingSource": "asr-with-local-word-estimates"
+    },
+    {
+      "text": "Samay,",
+      "start": 72.38,
+      "end": 73.54,
+      "words": [
+        {
+          "from": 0,
+          "to": 6,
+          "start": 72.38,
+          "end": 73.54
+        }
+      ],
+      "sourceLine": 25,
+      "reviewRequired": true,
+      "timingSource": "asr-with-local-word-estimates"
+    },
+    {
+      "text": "vamos a lograr transformar tus planes hoy",
+      "start": 73.54,
+      "end": 78.68,
+      "words": [
+        {
+          "from": 0,
+          "to": 5,
+          "start": 73.54,
+          "end": 74.26
+        },
+        {
+          "from": 6,
+          "to": 7,
+          "start": 74.26,
+          "end": 74.74
+        },
+        {
+          "from": 8,
+          "to": 14,
+          "start": 74.74,
+          "end": 76.02
+        },
+        {
+          "from": 15,
+          "to": 26,
+          "start": 76.02,
+          "end": 77.38
+        },
+        {
+          "from": 27,
+          "to": 30,
+          "start": 77.38,
+          "end": 77.64
+        },
+        {
+          "from": 31,
+          "to": 37,
+          "start": 77.64,
+          "end": 78.12
+        },
+        {
+          "from": 38,
+          "to": 41,
+          "start": 78.12,
+          "end": 78.68
+        }
+      ],
+      "sourceLine": 26
+    },
+    {
+      "text": "en una realidad.",
+      "start": 78.68,
+      "end": 80.46,
+      "words": [
+        {
+          "from": 0,
+          "to": 2,
+          "start": 78.68,
+          "end": 78.9
+        },
+        {
+          "from": 3,
+          "to": 6,
+          "start": 78.9,
+          "end": 79.46
+        },
+        {
+          "from": 7,
+          "to": 16,
+          "start": 79.46,
+          "end": 80.46
+        }
+      ],
+      "sourceLine": 27
+    },
+    {
+      "text": "Samay.",
+      "start": 81.58,
+      "end": 82.74,
+      "words": [
+        {
+          "from": 0,
+          "to": 6,
+          "start": 81.58,
+          "end": 82.74
+        }
+      ],
+      "sourceLine": 28
+    },
+    {
+      "text": "Samay.",
+      "start": 82.82,
+      "end": 83.98,
+      "words": [
+        {
+          "from": 0,
+          "to": 6,
+          "start": 82.82,
+          "end": 83.98
+        }
+      ],
+      "sourceLine": 29
+    },
+    {
+      "text": "Vamos a avanzar juntos como aliados,",
+      "start": 84.36,
+      "end": 88.86,
+      "words": [
+        {
+          "from": 0,
+          "to": 5,
+          "start": 84.36,
+          "end": 84.76
+        },
+        {
+          "from": 6,
+          "to": 7,
+          "start": 84.76,
+          "end": 85.28
+        },
+        {
+          "from": 8,
+          "to": 15,
+          "start": 85.28,
+          "end": 86.52
+        },
+        {
+          "from": 16,
+          "to": 22,
+          "start": 86.52,
+          "end": 87.38
+        },
+        {
+          "from": 23,
+          "to": 27,
+          "start": 87.38,
+          "end": 87.873
+        },
+        {
+          "from": 28,
+          "to": 36,
+          "start": 87.873,
+          "end": 88.86
+        }
+      ],
+      "sourceLine": 30,
+      "reviewRequired": true,
+      "timingSource": "asr-with-local-word-estimates"
+    },
+    {
+      "text": "nos vamos a alcanzar.",
+      "start": 88.86,
+      "end": 91.76,
+      "words": [
+        {
+          "from": 0,
+          "to": 3,
+          "start": 88.86,
+          "end": 89.5
+        },
+        {
+          "from": 4,
+          "to": 9,
+          "start": 89.5,
+          "end": 90.14
+        },
+        {
+          "from": 10,
+          "to": 11,
+          "start": 90.14,
+          "end": 90.52
+        },
+        {
+          "from": 12,
+          "to": 21,
+          "start": 90.52,
+          "end": 91.76
+        }
+      ],
+      "sourceLine": 31
+    }
+  ]
+}

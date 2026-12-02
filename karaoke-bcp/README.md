@@ -9,11 +9,15 @@ de estilo. El logo Samay aportado (`samay.png`) aparece al pie, centrado, en amb
 vistas. El inicio muestra «¡Tu voz es aliada de la Navidad!» y la invitación
 «Canta con nosotros este villancico» en naranja BCP.
 Los gráficos decorativos no capturan toques y se guardan con el paquete offline.
-El único tema activo es **Bells Samay**, la versión recomendada aportada (1:25),
-copiada sin recomprimir en `songs/bells-samay/audio.mp3`. La letra y sus tiempos
-son una transcripción local provisional, pendiente de cotejar con la letra final
-de Mureka. El catálogo anterior está respaldado en `songs/catalog-archive-20261127.js`;
-sus archivos siguen en el repo, pero no se ofrecen ni se descargan en el paquete actual.
+El repertorio del 02/12/2026 contiene tres grabaciones nuevas, copiadas del ZIP
+sin recomprimir: **Jingle Bells · Punk** (1:38), **Si tú tienes muchas ganas de
+aplaudir · Infantil** (1:32) y **Estrellita, ¿dónde estás? · Pop rock** (0:55).
+Cada carpeta de canción contiene `audio.mp3`, `letra.txt` y `lyrics-timed.json`.
+Las letras se transcribieron con reconocimiento local y revisión de fragmentos;
+los tiempos son propios de cada MP3, incluyen palabras estimadas y requieren
+revisión humana. `songs/IMPORT-20261202.json` registra origen, hash y cantidades.
+La anterior Bells Samay queda respaldada en `songs/catalog-archive-20261202.js`.
+Sus archivos siguen en el repo, pero no se ofrecen ni se descargan en el paquete actual.
 Los apartados siguientes documentan importaciones y ajustes históricos.
 
 El volumen de la música se controla desde un botón blanco de parlante abajo a la
