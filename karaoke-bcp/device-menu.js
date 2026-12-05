@@ -2,6 +2,7 @@ import { getDelay, setDelay, lyricTime, MIN_DELAY, MAX_DELAY, DELAY_KEY } from "
 import { onOfflineStatus, downloadOffline } from "./offline.js";
 import { getActiveTrack, getCalibration, saveCalibration, resetCalibration } from "./track-timing.js";
 import { mountMusicVolume } from "./music-volume.js";
+import { mountTotemLayout } from "./totem-layout.js";
 
 const controls = document.createElement("div");
 const publicView = document.body.matches('.controller-page,.player-page') && new URLSearchParams(location.search).get('settings') !== '1';
@@ -13,6 +14,17 @@ controls.innerHTML = `
   <button class="offline-indicator" type="button" data-state="checking" aria-haspopup="dialog" aria-label="Abrir ajustes de audio y descarga. Comprobando descarga sin conexión" title="Comprobando descarga sin conexión · Abrir ajustes"><span aria-hidden="true"></span></button>
   <dialog class="device-dialog" aria-labelledby="deviceTitle">
     <div class="device-heading"><h2 id="deviceTitle">Audio y descarga</h2><button class="device-close" type="button" aria-label="Cerrar ajustes">×</button></div>
+    <section id="totemLayout" aria-labelledby="totemLayoutTitle">
+      <h3 id="totemLayoutTitle">Márgenes del tótem</h3>
+      <p class="device-hint">Ajusta en vivo el espacio que tapa el marco. Superior baja el contenido; inferior sube el logo Samay y los controles de abajo.</p>
+      <label for="totemTop">Margen superior <output for="totemTop" data-totem-value="top">6%</output></label>
+      <input id="totemTop" type="range" min="0" max="20" step="0.5" value="6">
+      <label for="totemBottom">Margen inferior <output for="totemBottom" data-totem-value="bottom">4%</output></label>
+      <input id="totemBottom" type="range" min="0" max="20" step="0.5" value="4">
+      <label class="totem-linked" for="totemLinked"><input id="totemLinked" type="checkbox" checked> Mover ambos márgenes juntos</label>
+      <div class="delay-actions"><button id="previewTotemLayout" type="button" aria-pressed="false">Ver página mientras ajusto</button><button id="resetTotemLayout" type="button">Restablecer márgenes</button></div>
+      <p class="device-hint" id="totemSaveHint">Se guarda automáticamente en este navegador y funciona sin internet. Desmarca la opción para ajustar cada margen por separado.</p>
+    </section>
     <section aria-labelledby="bluetoothTitle">
       <h3 id="bluetoothTitle">Sincronización Bluetooth</h3>
       <p>Conecta tu altavoz y reproduce la prueba. Ajusta el retraso hasta que cada pitido coincida con el destello del círculo.</p>
@@ -46,8 +58,19 @@ controls.innerHTML = `
     </section>
   </dialog>`;
 document.body.append(controls);
+const totemSection = controls.querySelector("#totemLayout");
+if (document.body.matches('.controller-page,.player-page')) mountTotemLayout(totemSection);
+else totemSection.hidden = true;
 if (document.body.matches('.controller-page,.player-page')) mountMusicVolume();
 const dialog = controls.querySelector("dialog");
+const previewLayout = controls.querySelector("#previewTotemLayout");
+function setLayoutPreview(enabled) {
+  dialog.classList.toggle("layout-preview", enabled);
+  previewLayout.setAttribute("aria-pressed", String(enabled));
+  previewLayout.textContent = enabled ? "Volver a todos los ajustes" : "Ver página mientras ajusto";
+}
+previewLayout.onclick = () => setLayoutPreview(!dialog.classList.contains("layout-preview"));
+dialog.addEventListener("close", () => setLayoutPreview(false));
 const slider = controls.querySelector("#bluetoothDelay");
 const output = controls.querySelector("#delayValue");
 const indicator = controls.querySelector(".offline-indicator");

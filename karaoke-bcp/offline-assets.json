@@ -1,11 +1,11 @@
 {
-  "version": "4892c82afa189877b30c",
-  "totalBytes": 13429217,
+  "version": "b69326586fb726543290",
+  "totalBytes": 13434220,
   "assets": [
     {
       "url": "admin.html",
       "size": 5605,
-      "sha256": "223c3cb4592ad01472fd1b002658d16808e11cbdfc579dcb5492b31700bd74c2"
+      "sha256": "a21337eb168ed10a1711cd94141fd1fca6bf6e903e8595367cf61f96242a3312"
     },
     {
       "url": "assets/audio/bluetooth-calibration.wav",
@@ -189,18 +189,18 @@
     },
     {
       "url": "device-menu.css",
-      "size": 5578,
-      "sha256": "e958221cc6b20cccf234cc0a1cb42e1c530d117e805fe694c5a120007901986c"
+      "size": 6247,
+      "sha256": "6b5568581bc0327534bf6f3e012492b38006f8c1d001ea51b19a4aa6607ac8bc"
     },
     {
       "url": "device-menu.js",
-      "size": 12144,
-      "sha256": "3d753287ddc05f91946200d4f58558ec924f7bbb6232d17a54180fabbb3c7c7f"
+      "size": 14095,
+      "sha256": "f17fd5c887f7e675531072cd13dd3d9145f95fb606464b64d38361f9bbe2a294"
     },
     {
       "url": "index.html",
       "size": 2819,
-      "sha256": "40842a8f05550ea42917d6e9fffaf09452e44539e49394233fd4e07e7e279b19"
+      "sha256": "48b6ed2c70f461e01a561dce9cb07dc061fee928569f3fa59ef2da3263afd487"
     },
     {
       "url": "karaoke.css",
@@ -235,7 +235,7 @@
     {
       "url": "player.html",
       "size": 4315,
-      "sha256": "8315eeef67734673f2e52999d217a2ddb1387e94b8698d48b9f87daf28185b22"
+      "sha256": "b631443510861a01bc4aa44a68aee81981d526aae563fc3e81f6aaafa363e3fd"
     },
     {
       "url": "player.js",
@@ -305,12 +305,17 @@
     {
       "url": "timing-editor.html",
       "size": 3355,
-      "sha256": "976cf2c35b382fb66e1ae0d729c189e3b63c4514750ddd2c5a1ad13a0a02d469"
+      "sha256": "8b4247ff42913290d10a34eb1e96d9ba1f334db5ddbb8b36921ab0d51bb1cd72"
     },
     {
       "url": "timing-editor.js",
       "size": 11040,
       "sha256": "5cd2125573a31026b2ff27441c08845fea1985289c8d195f6b083cce1c65f309"
+    },
+    {
+      "url": "totem-layout.js",
+      "size": 2383,
+      "sha256": "25fed1a1fd7f84e8092acee2baa38363e51fe258d18f3c117ea6121408ad4865"
     },
     {
       "url": "track-timing.js",

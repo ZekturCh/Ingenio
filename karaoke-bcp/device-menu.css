@@ -18,6 +18,13 @@
 .device-dialog p{margin:8px 0 14px}
 .device-dialog label{display:flex;justify-content:space-between;font-weight:700;gap:8px}
 .device-dialog output{font-variant-numeric:tabular-nums;white-space:nowrap}
+.device-dialog .totem-linked{justify-content:flex-start;align-items:center;min-height:44px;margin:4px 0 8px;cursor:pointer}
+.totem-linked input{width:22px;height:22px;flex:none;accent-color:#ff5300}
+.device-dialog.layout-preview{inset:auto max(12px,env(safe-area-inset-right)) calc(72px + var(--totem-bottom,4dvh)) auto;width:min(360px,calc(100% - 24px));margin:0;padding:16px;max-height:calc(80dvh - 24px)}
+.device-dialog.layout-preview::backdrop{background:transparent}
+.device-dialog.layout-preview section:not(#totemLayout){display:none}
+.device-dialog.layout-preview .device-heading h2{font-size:18px}
+.device-dialog.layout-preview #totemLayout h3{margin-top:4px}
 .device-dialog input[type="range"]{display:block;width:100%;min-height:44px;accent-color:#c54b12}
 .delay-actions{display:flex;gap:8px;flex-wrap:wrap}
 .delay-actions button,#retryOffline{min-height:44px;border:1px solid #a56c3c;border-radius:8px;padding:8px 12px;color:#42230c;background:#ffdc9e;font-weight:700}

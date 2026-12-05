@@ -7,6 +7,10 @@ El marco físico del tótem se compensa con `--totem-top: 6dvh` y
 `--totem-bottom: 4dvh`: el contenido empieza más abajo y el pie con Samay,
 estado offline, acceso de ajustes y volumen queda más arriba. El fondo es azul
 sólido `#052457`, sin degradado. Estos ajustes están en `cuylandia.css`.
+Desde el punto verde, «Márgenes del tótem» permite ajustar ambos valores de 0 a
+20% en vivo, juntos o por separado, y restablecer 6%/4%. Se guardan en ese
+navegador para inicio y reproducción, también offline. «Ver página mientras
+ajusto» reduce el diálogo para calibrar mirando la pantalla.
 La corrección del cliente usa azul marino, destellos blancos grandes y naranja
 pequeños (`sparkles.svg`), sin los letreros grandes de marquesina: eran referencia
 de estilo. El logo Samay aportado (`samay.png`) aparece al pie, centrado, en ambas
