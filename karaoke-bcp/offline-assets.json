@@ -1,11 +1,11 @@
 {
-  "version": "b69326586fb726543290",
-  "totalBytes": 13434220,
+  "version": "273e51abf48e7f8a62eb",
+  "totalBytes": 13434522,
   "assets": [
     {
       "url": "admin.html",
       "size": 5605,
-      "sha256": "a21337eb168ed10a1711cd94141fd1fca6bf6e903e8595367cf61f96242a3312"
+      "sha256": "3939d5b35de34cc322af32683c5f1c28a15573c9cef6c688d831120bacd53a8c"
     },
     {
       "url": "assets/audio/bluetooth-calibration.wav",
@@ -184,8 +184,8 @@
     },
     {
       "url": "cuylandia.css",
-      "size": 10432,
-      "sha256": "f551a5393134d0e8550186ac83b9b90b9058a26bb107d19a2effc93dfec4ad80"
+      "size": 10734,
+      "sha256": "3d9d9e2ca86f69b7163be36dbf3f8416788cee4de8a12808ee731a4e1e534825"
     },
     {
       "url": "device-menu.css",
@@ -200,7 +200,7 @@
     {
       "url": "index.html",
       "size": 2819,
-      "sha256": "48b6ed2c70f461e01a561dce9cb07dc061fee928569f3fa59ef2da3263afd487"
+      "sha256": "caef44654975c50246f7a0b147cb51055a9b808d6c883ff28b87948a1e0e5e69"
     },
     {
       "url": "karaoke.css",
@@ -235,7 +235,7 @@
     {
       "url": "player.html",
       "size": 4315,
-      "sha256": "b631443510861a01bc4aa44a68aee81981d526aae563fc3e81f6aaafa363e3fd"
+      "sha256": "3c0fd5fefd56fb9bbef7ce528e1b96702b55ca94d103f90422cd62535686da9a"
     },
     {
       "url": "player.js",
@@ -305,7 +305,7 @@
     {
       "url": "timing-editor.html",
       "size": 3355,
-      "sha256": "8b4247ff42913290d10a34eb1e96d9ba1f334db5ddbb8b36921ab0d51bb1cd72"
+      "sha256": "1a7ea5912e96a48998aee9ee8cc453d185664b295b6b424f7d3c574cfefb5523"
     },
     {
       "url": "timing-editor.js",

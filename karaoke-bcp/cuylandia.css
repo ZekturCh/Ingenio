@@ -61,6 +61,11 @@ body{font-family:var(--display);background:var(--blue);color:white}
 .samayLogo img{position:absolute;max-width:none;width:138.45%;left:-19.28%;top:-67.5%;height:auto}
 .stage .top .samayLogo{margin-inline:auto}
 .stage .fullscreenControl{margin-left:0}
+/* Keep playback navigation stacked at the right, clear of the centered logo. */
+.stage .top{flex-direction:column;align-items:flex-end;justify-content:flex-start;align-self:start;gap:8px}
+.stage #backBtn{width:52px;height:52px}
+.stage .playerBrand{padding-inline:64px}
+.stage .cuyLogo{max-width:100%}
 .controller-shell .brandHeadline{font-size:clamp(30px,3.6vw,54px);max-width:16ch;margin-top:12px}
 .controller-shell .brandDescription{font-size:clamp(15px,1.45vw,21px);line-height:1.55;max-width:37ch;color:var(--orange);font-weight:600}
 .brandDescription strong{display:block;font-weight:600;margin-top:8px;color:#ffb17e}

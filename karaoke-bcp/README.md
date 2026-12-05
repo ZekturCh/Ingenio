@@ -151,7 +151,8 @@ de palabras siguen usando el pintado palabra por palabra.
 
 La vista publica no tiene menus desplegables ni engranaje de configuracion.
 El boton cuadrado superior derecho alterna pantalla completa (52 x 52 px).
-En reproduccion, el icono de menu izquierdo vuelve directamente al selector.
+En reproduccion, el icono de menu vuelve directamente al selector y queda a la
+derecha, encima del boton de pantalla completa.
 Los controles de favoritos de cada cancion se conservan.
 
 Las 28 canciones ofrecen Coro y Completa. Coro reproduce solo un intervalo del
