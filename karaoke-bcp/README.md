@@ -3,6 +3,10 @@
 La identidad pública usa azul, naranja, estrellas y el logo transparente aportado
 en `assets/brand/cuylandia/`. `cuylandia.css` aplica el tema al selector, la
 reproducción y los diálogos, conservando Flexo y los controles de audio existentes.
+El marco físico del tótem se compensa con `--totem-top: 6dvh` y
+`--totem-bottom: 4dvh`: el contenido empieza más abajo y el pie con Samay,
+estado offline, acceso de ajustes y volumen queda más arriba. El fondo es azul
+sólido `#052457`, sin degradado. Estos ajustes están en `cuylandia.css`.
 La corrección del cliente usa azul marino, destellos blancos grandes y naranja
 pequeños (`sparkles.svg`), sin los letreros grandes de marquesina: eran referencia
 de estilo. El logo Samay aportado (`samay.png`) aparece al pie, centrado, en ambas

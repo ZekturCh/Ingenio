@@ -1,7 +1,7 @@
 /* CuyLandia skin: playback, timing and offline behavior stay in their own modules. */
-:root{--blue:#062d69;--orange:#ff5300;--yellow:#ffc844;--cream:#fff8ef;--ink:#062d69;--red:#ff5c00;--display:"Flexo Karaoke",Flexo,Arial,sans-serif}
+:root{--blue:#052457;--orange:#ff5300;--yellow:#ffc844;--cream:#fff8ef;--ink:#062d69;--red:#ff5c00;--display:"Flexo Karaoke",Flexo,Arial,sans-serif;--totem-top:6dvh;--totem-bottom:4dvh}
 body{font-family:var(--display);background:var(--blue);color:white}
-.app,.stage{overflow:clip;background:radial-gradient(ellipse at 15% 12%,#104480 0,transparent 55%),linear-gradient(135deg,#062d69,#052457);color:white}
+.app,.stage{overflow:clip;background:var(--blue);color:white}
 .app::before,.stage::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url("assets/brand/cuylandia/star.svg") 6% 21%/38px 38px no-repeat,url("assets/brand/cuylandia/star.svg") 92% 38%/65px 65px no-repeat,url("assets/brand/cuylandia/star.svg") 13% 87%/22px 22px no-repeat;opacity:.85}
 .app::after,.stage::after{content:"";position:absolute;z-index:-1;width:55vw;height:55vw;right:-36vw;bottom:-32vw;border:2px solid #ff7d3455;border-radius:50%;box-shadow:0 0 0 36px #ff7d3410,0 0 0 72px #ff7d3408;pointer-events:none}
 .controller-shell{--playlist-inset:0%;padding-bottom:84px;gap:20px;grid-template-rows:52px auto minmax(0,1fr);min-height:0}
@@ -68,3 +68,12 @@ body{font-family:var(--display);background:var(--blue);color:white}
 @media(min-width:700px) and (orientation:portrait){.top .samayLogo{width:134px}.controller-shell{grid-template-rows:80px auto minmax(0,1fr)}.stage{grid-template-rows:80px var(--brand-row) minmax(0,1fr) 64px}}
 @media(max-height:750px){.controller-shell .brandHeadline{font-size:32px}.controller-shell .brandMasthead .cuyLogo{max-width:400px;margin-bottom:4px}.controller-shell .brandDescription{font-size:15px}}
 @media(max-height:540px){.controller-shell .brandHeadline{font-size:26px}.controller-shell .brandDescription{display:block;font-size:13px;line-height:1.35}.controller-shell .brandMasthead .cuyLogo{max-width:260px}.controller-shell .brandDescription strong{margin-top:4px}.top .samayLogo{width:80px}}
+
+/* Keep the live interface inside the totem's physical top and bottom frame. */
+.controller-shell,.stage{height:calc(100dvh - var(--totem-top) - var(--totem-bottom));min-height:0;margin-top:0;top:var(--totem-top)}
+.footerSamay{bottom:calc(max(6px,env(safe-area-inset-bottom)) + var(--totem-bottom))}
+.device-controls{bottom:calc(max(4px,env(safe-area-inset-bottom)) + var(--totem-bottom))}
+.device-open{bottom:calc(max(8px,env(safe-area-inset-bottom)) + var(--totem-bottom))}
+.music-volume{bottom:calc(max(8px,env(safe-area-inset-bottom)) + var(--totem-bottom))}
+.music-volume-panel{bottom:calc(66px + var(--totem-bottom))}
+.dialog,.device-dialog{max-height:calc(100dvh - var(--totem-top) - var(--totem-bottom) - 24px)}
